@@ -30,13 +30,12 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
 import com.ismartcoding.plain.i18n.Res
-import com.ismartcoding.plain.i18n.chat
+import com.ismartcoding.plain.i18n.content
 import com.ismartcoding.plain.ui.resources.layout_grid as ui_drawable_layout_grid
-import com.ismartcoding.plain.i18n.settings
-import com.ismartcoding.plain.ui.resources.page_info as ui_drawable_page_info
-import com.ismartcoding.plain.ui.resources.message_circle as ui_drawable_message_circle
-import com.ismartcoding.plain.ui.resources.search as ui_drawable_search
-import com.ismartcoding.plain.i18n.tools
+import com.ismartcoding.plain.i18n.devices
+import com.ismartcoding.plain.ui.resources.house as ui_drawable_house
+import com.ismartcoding.plain.ui.resources.devices as ui_drawable_devices
+import com.ismartcoding.plain.i18n.home
 import com.ismartcoding.plain.ui.base.PScaffold
 import com.ismartcoding.plain.ui.theme.primaryPill
 import org.jetbrains.compose.resources.DrawableResource
@@ -44,7 +43,6 @@ import org.jetbrains.compose.resources.StringResource
 import org.jetbrains.compose.resources.painterResource
 import org.jetbrains.compose.resources.stringResource
 import com.ismartcoding.plain.ui.resources.Res as UiRes
-import com.ismartcoding.plain.i18n.search
 
 internal data class MainNavItem(
     val index: Int,
@@ -52,11 +50,12 @@ internal data class MainNavItem(
     val label: StringResource,
 )
 
+internal const val SEARCH_ROOT_TAB = 3
+
 internal val mainNavItems = listOf(
-    MainNavItem(1, UiRes.drawable.ui_drawable_message_circle, Res.string.chat),
-    MainNavItem(2, UiRes.drawable.ui_drawable_layout_grid, Res.string.tools),
-    MainNavItem(3, UiRes.drawable.ui_drawable_search, Res.string.search),
-    MainNavItem(0, UiRes.drawable.ui_drawable_page_info, Res.string.settings),
+    MainNavItem(0, UiRes.drawable.ui_drawable_house, Res.string.home),
+    MainNavItem(2, UiRes.drawable.ui_drawable_layout_grid, Res.string.content),
+    MainNavItem(1, UiRes.drawable.ui_drawable_devices, Res.string.devices),
 )
 
 // Material 3 window width classes: compact < 600dp <= medium < 840dp <= expanded.

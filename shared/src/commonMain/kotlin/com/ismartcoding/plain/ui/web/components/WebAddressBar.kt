@@ -61,6 +61,7 @@ fun WebAddressBar(
     isHttps: Boolean,
     lanIpv4Addresses: List<String>,
     modifier: Modifier = Modifier,
+    dialogTheme: @Composable (@Composable () -> Unit) -> Unit = { it() },
 ) {
     val port = if (isHttps) Prefs.httpsPort.collectAsState() else Prefs.httpPort.collectAsState()
     // Shared persisted state so the HTTP/HTTPS pager pages stay in sync.
@@ -130,42 +131,44 @@ fun WebAddressBar(
         }
     }
 
-    if (mdnsEditDialogVisible) {
-        MdnsAndPortEditDialog(
-            isHttps = isHttps,
-            currentHostname = hostname,
-            currentPort = port.value,
-            onDismiss = { mdnsEditDialogVisible = false },
-            onSave = { newHostname, newPort ->
-                val hostnameChanged = newHostname != hostname
-                val portChanged = newPort != port.value
-                mdnsEditDialogVisible = false
-                scope.launch {
-                    if (hostnameChanged) Prefs.setMdnsHostname(newHostname)
-                    if (portChanged) HttpServerManager.changePort(isHttps, newPort)
-                    else if (hostnameChanged) HttpServerManager.restartHttpServer()
-                }
-            },
-        )
-    }
+    dialogTheme {
+        if (mdnsEditDialogVisible) {
+            MdnsAndPortEditDialog(
+                isHttps = isHttps,
+                currentHostname = hostname,
+                currentPort = port.value,
+                onDismiss = { mdnsEditDialogVisible = false },
+                onSave = { newHostname, newPort ->
+                    val hostnameChanged = newHostname != hostname
+                    val portChanged = newPort != port.value
+                    mdnsEditDialogVisible = false
+                    scope.launch {
+                        if (hostnameChanged) Prefs.setMdnsHostname(newHostname)
+                        if (portChanged) HttpServerManager.changePort(isHttps, newPort)
+                        else if (hostnameChanged) HttpServerManager.restartHttpServer()
+                    }
+                },
+            )
+        }
 
-    if (portDialogVisible) {
-        PortSelectionDialog(
-            isHttps = isHttps,
-            currentPort = port.value,
-            onDismiss = { portDialogVisible = false },
-            onSelect = {
-                portDialogVisible = false
-                if (it != port.value) scope.launch { HttpServerManager.changePort(isHttps, it) }
-            },
-        )
-    }
+        if (portDialogVisible) {
+            PortSelectionDialog(
+                isHttps = isHttps,
+                currentPort = port.value,
+                onDismiss = { portDialogVisible = false },
+                onSelect = {
+                    portDialogVisible = false
+                    if (it != port.value) scope.launch { HttpServerManager.changePort(isHttps, it) }
+                },
+            )
+        }
 
-    if (qrCodeDialogVisible) {
-        WebAddressBarQrDialog(
-            url = qrCodeUrl,
-            onClose = { qrCodeDialogVisible = false },
-        )
+        if (qrCodeDialogVisible) {
+            WebAddressBarQrDialog(
+                url = qrCodeUrl,
+                onClose = { qrCodeDialogVisible = false },
+            )
+        }
     }
 }
 

@@ -211,4 +211,9 @@
     <string name="mirror_checking">Shizuku-வைச் சரிபார்க்கிறது…</string>
     <string name="mirror_unavailable">Shizuku கிடைக்கவில்லை</string>
     <string name="mirror_accessibility">அணுகல்தன்மையைப் பயன்படுத்தவும்</string>
+    <string name="content">உள்ளடக்கம்</string>
+    <string name="link_connected">உங்கள் கணினியுடன் இணைக்கப்பட்டது</string>
+    <string name="link_connected_desc">உங்கள் Wi-Fi வழியாக, மேகம் இல்லாமல்</string>
+    <string name="link_ready">இணைக்கத் தயார்</string>
+    <string name="link_off">கணினி அணுகல் முடக்கப்பட்டுள்ளது</string>
 </resources>

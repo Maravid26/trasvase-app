@@ -211,4 +211,9 @@
     <string name="mirror_checking">Проверка Shizuku…</string>
     <string name="mirror_unavailable">Shizuku недоступен</string>
     <string name="mirror_accessibility">Использовать специальные возможности</string>
+    <string name="content">Контент</string>
+    <string name="link_connected">Подключено к компьютеру</string>
+    <string name="link_connected_desc">По вашей сети Wi-Fi, без облака</string>
+    <string name="link_ready">Готово к подключению</string>
+    <string name="link_off">Доступ с компьютера выключен</string>
 </resources>

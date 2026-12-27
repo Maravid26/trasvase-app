@@ -32,7 +32,7 @@ object MainViewModel {
     private val navigationWrites = Mutex()
 
     internal fun restoreNavigationOnStartup() {
-        currentRootTab.intValue = Prefs.lastRootTab.takeIf { tab -> mainNavItems.any { it.index == tab } } ?: 1
+        currentRootTab.intValue = Prefs.lastRootTab.takeIf { tab -> mainNavItems.any { it.index == tab } } ?: 0
         val peerId = Prefs.selectedDeviceId.value
         if (peerId.isEmpty()) return
         restoringDeviceSelection.value = true
@@ -115,7 +115,7 @@ object MainViewModel {
     }
 
     val shortcutMediaPath = mutableStateOf<String?>(null)
-    val currentRootTab = mutableIntStateOf(1)
+    val currentRootTab = mutableIntStateOf(0)
     val pendingLoginRequest = mutableStateOf<WebLoginRequestFacts?>(null)
     val pendingPairingRequest = mutableStateOf<PairingRequestNotice?>(null)
     val pendingChannelInvite = mutableStateOf<Routing.ChannelInviteRequest?>(null)

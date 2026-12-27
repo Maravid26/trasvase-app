@@ -211,4 +211,9 @@
     <string name="mirror_checking">Shizuku kontrol ediliyor…</string>
     <string name="mirror_unavailable">Shizuku kullanılamıyor</string>
     <string name="mirror_accessibility">Erişilebilirliği kullan</string>
+    <string name="content">İçerik</string>
+    <string name="link_connected">Bilgisayarınıza bağlı</string>
+    <string name="link_connected_desc">Wi-Fi ağınız üzerinden, bulut olmadan</string>
+    <string name="link_ready">Bağlanmaya hazır</string>
+    <string name="link_off">Bilgisayar erişimi kapalı</string>
 </resources>

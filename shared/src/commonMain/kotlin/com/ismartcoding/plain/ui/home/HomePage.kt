@@ -2,6 +2,7 @@ package com.ismartcoding.plain.ui.home
 
 import com.ismartcoding.plain.platform.network.NetworkEvents
 
+import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.lazy.LazyColumn
@@ -9,6 +10,7 @@ import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
@@ -51,6 +53,10 @@ import com.ismartcoding.plain.ui.theme.PlainTheme
 import com.ismartcoding.plain.ui.theme.onWarningContainer
 import com.ismartcoding.plain.ui.settings.UpdateViewModel
 import com.ismartcoding.plain.ui.navigation.MainNavScaffold
+import com.ismartcoding.plain.ui.navigation.SEARCH_ROOT_TAB
+import com.ismartcoding.plain.ui.tools.FeatureItem
+import com.ismartcoding.plain.ui.tools.getList
+import com.ismartcoding.plain.ui.tools.rememberToolsViewModel
 import com.ismartcoding.plain.ui.settings.UpdateDialog
 import com.ismartcoding.plain.HttpServerManager
 import com.ismartcoding.plain.features.settings.ServiceState
@@ -110,10 +116,14 @@ fun HomePage(
         StayOnlineModeOverlay { showStayOnlineOverlay = false }
     }
 
+    val enabledFeatures by rememberToolsViewModel().enabledFeatures.collectAsState()
+    val allFeatures = remember(navController) { FeatureItem.getList(navController) }
+    val features = enabledFeatures.mapNotNull { name -> allFeatures.find { it.type.name == name } }
+
     MainNavScaffold(
         selectedIndex = 0,
         onTabSelected = onTabSelected,
-        topBar = { TopBarHome(navController) },
+        topBar = { TopBarHome(navController, onSearch = { onTabSelected(SEARCH_ROOT_TAB) }) },
     ) { paddingValues ->
         PullToRefresh(
             modifier = Modifier
@@ -124,11 +134,8 @@ fun HomePage(
             LazyColumn(Modifier.fillMaxSize()) {
                 item {
                     TopSpace()
-                    PCard(modifier = Modifier.padding(horizontal = PlainTheme.PAGE_HORIZONTAL_MARGIN).testTag("http-service")) {
-                        HttpServiceSection(
-                            state = serviceState,
-                            onChange = { coIO { HttpServerManager.configure(!running) } },
-                        )
+                    Box(Modifier.padding(horizontal = PlainTheme.PAGE_HORIZONTAL_MARGIN).testTag("settings-remote-access")) {
+                        DesktopAccessSection(navController, serviceState)
                     }
                     VerticalSpace(16.dp)
                     val serviceError = httpServerError.ifEmpty { httpServerResourcesError }.ifEmpty { foregroundServiceError }
@@ -176,8 +183,13 @@ fun HomePage(
                         }
                     }
                     if (showVpnWarning || showNotificationWarning || showOverlayWarning) VerticalSpace(16.dp)
-                    PCard(modifier = Modifier.padding(horizontal = PlainTheme.PAGE_HORIZONTAL_MARGIN).testTag("settings-remote-access")) {
-                        DesktopAccessSection(navController, enabled = running)
+                    QuickAccess(features, Modifier.padding(horizontal = PlainTheme.PAGE_HORIZONTAL_MARGIN))
+                    VerticalSpace(20.dp)
+                    PCard(modifier = Modifier.padding(horizontal = PlainTheme.PAGE_HORIZONTAL_MARGIN).testTag("http-service")) {
+                        HttpServiceSection(
+                            state = serviceState,
+                            onChange = { coIO { HttpServerManager.configure(!running) } },
+                        )
                     }
                     VerticalSpace(16.dp)
                 }

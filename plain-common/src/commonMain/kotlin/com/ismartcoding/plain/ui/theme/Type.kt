@@ -1,10 +1,16 @@
 package com.ismartcoding.plain.ui.theme
 
 import androidx.compose.material3.Typography
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.remember
 import androidx.compose.ui.text.TextStyle
+import androidx.compose.ui.text.font.FontFamily
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextDirection
 import androidx.compose.ui.unit.sp
+import com.ismartcoding.plain.ui.resources.Res
+import com.ismartcoding.plain.ui.resources.instrument_sans
+import org.jetbrains.compose.resources.Font
 
 val SystemTypography = Typography(
     displayLarge = TextStyle(
@@ -99,24 +105,32 @@ val SystemTypography = Typography(
     ),
 )
 
-internal fun TextStyle.applyTextDirection() = this.copy(textDirection = TextDirection.Content)
+private fun TextStyle.content(font: FontFamily) =
+    copy(fontFamily = font, letterSpacing = 0.sp, textDirection = TextDirection.Content)
 
-internal fun Typography.applyTextDirection() = this.copy(
-    displayLarge = displayLarge.applyTextDirection(),
-    displayMedium = displayMedium.applyTextDirection(),
-    displaySmall = displaySmall.applyTextDirection(),
-    headlineLarge = headlineLarge.applyTextDirection(),
-    headlineMedium = headlineMedium.applyTextDirection(),
-    headlineSmall = headlineSmall.applyTextDirection(),
-    titleLarge = titleLarge.applyTextDirection(),
-    titleMedium = titleMedium.applyTextDirection(),
-    titleSmall = titleSmall.applyTextDirection(),
-    bodyLarge = bodyLarge.applyTextDirection(),
-    bodyMedium = bodyMedium.applyTextDirection(),
-    bodySmall = bodySmall.applyTextDirection(),
-    labelLarge = labelLarge.applyTextDirection(),
-    labelMedium = labelMedium.applyTextDirection(),
-    labelSmall = labelSmall.applyTextDirection(),
+private fun Typography.content(font: FontFamily) = this.copy(
+    displayLarge = displayLarge.content(font),
+    displayMedium = displayMedium.content(font),
+    displaySmall = displaySmall.content(font),
+    headlineLarge = headlineLarge.content(font),
+    headlineMedium = headlineMedium.content(font),
+    headlineSmall = headlineSmall.content(font),
+    titleLarge = titleLarge.content(font),
+    titleMedium = titleMedium.content(font),
+    titleSmall = titleSmall.content(font),
+    bodyLarge = bodyLarge.content(font),
+    bodyMedium = bodyMedium.content(font),
+    bodySmall = bodySmall.content(font),
+    labelLarge = labelLarge.content(font),
+    labelMedium = labelMedium.content(font),
+    labelSmall = labelSmall.content(font),
 )
 
-internal val ContentTypography = SystemTypography.applyTextDirection()
+@Composable
+internal fun contentTypography(): Typography {
+    val font = FontFamily(
+        listOf(FontWeight.Normal, FontWeight.Medium, FontWeight.SemiBold, FontWeight.Bold)
+            .map { Font(Res.font.instrument_sans, it) },
+    )
+    return remember(font) { SystemTypography.content(font) }
+}

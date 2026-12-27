@@ -211,4 +211,9 @@
     <string name="mirror_checking">Shizuku की जाँच हो रही है…</string>
     <string name="mirror_unavailable">Shizuku उपलब्ध नहीं है</string>
     <string name="mirror_accessibility">एक्सेसिबिलिटी का इस्तेमाल करें</string>
+    <string name="content">सामग्री</string>
+    <string name="link_connected">आपके कंप्यूटर से जुड़ा है</string>
+    <string name="link_connected_desc">आपके Wi-Fi पर, बिना क्लाउड के</string>
+    <string name="link_ready">जुड़ने के लिए तैयार</string>
+    <string name="link_off">कंप्यूटर एक्सेस बंद है</string>
 </resources>

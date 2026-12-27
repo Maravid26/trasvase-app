@@ -211,4 +211,9 @@
     <string name="mirror_checking">جاري التحقق من Shizuku…</string>
     <string name="mirror_unavailable">Shizuku غير متاح</string>
     <string name="mirror_accessibility">استخدام إمكانية الوصول</string>
+    <string name="content">المحتوى</string>
+    <string name="link_connected">متصل بحاسوبك</string>
+    <string name="link_connected_desc">عبر شبكة Wi-Fi لديك، دون سحابة</string>
+    <string name="link_ready">جاهز للاتصال</string>
+    <string name="link_off">الوصول من الحاسوب متوقف</string>
 </resources>

@@ -211,4 +211,9 @@
     <string name="mirror_checking">Comprobando Shizuku…</string>
     <string name="mirror_unavailable">Shizuku no disponible</string>
     <string name="mirror_accessibility">Usar accesibilidad</string>
+    <string name="content">Contenido</string>
+    <string name="link_connected">Conectado con tu PC</string>
+    <string name="link_connected_desc">Por tu wifi, sin nube</string>
+    <string name="link_ready">Listo para conectar</string>
+    <string name="link_off">Acceso desde el PC apagado</string>
 </resources>

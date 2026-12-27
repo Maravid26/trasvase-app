@@ -27,11 +27,11 @@ class SelectedDeviceTest {
     }
 
     @Test
-    fun startup_restores_each_saved_tab_and_uses_chat_for_unknown_tabs() {
+    fun startup_restores_each_saved_tab_and_uses_home_for_unknown_tabs() {
         for (tab in listOf(0, 1, 2, 3, -1, 4)) {
             Prefs.update(PrefKeys.LAST_ROOT_TAB, JsonPrimitive(tab))
             MainViewModel.restoreNavigationOnStartup()
-            assertEquals(if (tab in 0..3) tab else 1, MainViewModel.currentRootTab.intValue)
+            assertEquals(if (tab in 0..2) tab else 0, MainViewModel.currentRootTab.intValue)
         }
     }
 

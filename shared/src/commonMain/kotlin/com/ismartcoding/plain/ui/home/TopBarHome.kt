@@ -20,6 +20,7 @@ import com.ismartcoding.plain.rust.graphql.GraphqlApi
 import com.ismartcoding.plain.ui.base.PIcon
 import com.ismartcoding.plain.ui.base.PTopAppBar
 import com.ismartcoding.plain.ui.components.ActionButtonScan
+import com.ismartcoding.plain.ui.components.ActionButtonSearch
 import com.ismartcoding.plain.ui.components.ActionButtonSettings
 import com.ismartcoding.plain.ui.components.DeviceRenameDialog
 import com.ismartcoding.plain.ui.navigation.Routing
@@ -30,7 +31,7 @@ import org.jetbrains.compose.resources.stringResource
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
-fun TopBarHome(navController: NavHostController) {
+fun TopBarHome(navController: NavHostController, onSearch: () -> Unit) {
     val localName by Prefs.deviceName.collectAsState()
     val deviceName = localName.ifEmpty { getDeviceName() }
     var showRename by remember { mutableStateOf(false) }
@@ -50,6 +51,7 @@ fun TopBarHome(navController: NavHostController) {
             )
         },
         actions = {
+            ActionButtonSearch(onSearch)
             ActionButtonScan { navController.navigate(Routing.Scan) }
             ActionButtonSettings { navController.navigate(Routing.Settings) }
         },
