@@ -1,6 +1,7 @@
 package com.ismartcoding.plain.ui.settings
 
 import com.ismartcoding.plain.ui.components.PSwitch
+import com.ismartcoding.plain.ui.lock.AppLockSetting
 import com.ismartcoding.plain.ui.media.extensions.collectAsStateValue
 import androidx.compose.foundation.layout.padding
 import com.ismartcoding.plain.ui.theme.PlainTheme
@@ -81,6 +82,7 @@ internal fun SettingsCardItems(navController: NavHostController) {
             showMore = true,
         )
     }
+    AppLockSetting()
     VerticalSpace(16.dp)
     PCard(modifier = Modifier.padding(horizontal = PlainTheme.PAGE_HORIZONTAL_MARGIN)) {
         PListItem(

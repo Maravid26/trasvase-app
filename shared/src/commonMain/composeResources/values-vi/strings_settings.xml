@@ -165,4 +165,9 @@
     <string name="legacy_data_upgrade_delete_prompt">Xóa các bản sao cũ của dữ liệu đã nhập? Dữ liệu đã nhập vẫn khả dụng trong ứng dụng.</string>
     <string name="source_code">Mã nguồn</string>
     <string name="based_on_plainapp">Dựa trên PlainApp, phần mềm tự do (AGPL-3.0)</string>
+    <string name="app_lock">App lock</string>
+    <string name="app_lock_desc">Asks for your fingerprint, face or phone PIN when you open the app or after a minute away from it.</string>
+    <string name="app_lock_locked">Trasvase is locked</string>
+    <string name="app_lock_unlock">Unlock</string>
+    <string name="app_lock_needs_screen_lock">First set a PIN, pattern or password as your phone’s screen lock.</string>
 </resources>

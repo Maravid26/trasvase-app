@@ -27,6 +27,8 @@ internal data class DeviceIdentity(val peerId: String, val publicKey: String)
 object MainViewModel {
     internal val selectedDevice = mutableStateOf<DeviceIdentity?>(null)
     internal val pendingSearchHit = mutableStateOf<GlobalSearchHit?>(null)
+    /** While true, nothing may open a window above the app lock. */
+    internal val appLocked = mutableStateOf(false)
     internal val restoringDeviceSelection = mutableStateOf(false)
     private val navigationScope = CoroutineScope(SupervisorJob() + Dispatchers.Main)
     private val navigationWrites = Mutex()

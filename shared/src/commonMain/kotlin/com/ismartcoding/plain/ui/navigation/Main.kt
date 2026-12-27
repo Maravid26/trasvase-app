@@ -107,7 +107,8 @@ fun Main(
 
     Box(modifier = Modifier.background(MaterialTheme.colorScheme.backgroundNormal)) {
         MainNavGraph(navController, audioQueueVM, peerVM, channelVM, noteTagsVM, pomodoroVM, platformPages, batterySettings)
-        MainRequestNavigation(navController)
+        val appLocked by MainViewModel.appLocked
+        if (!appLocked) MainRequestNavigation(navController)
 
         // Global fullscreen audio player: hosted above all pages so playback
         // keeps working across tabs, with the page beneath visible during the
@@ -126,8 +127,10 @@ fun Main(
             ShortcutMediaPreviewer(shortcutMediaPath!!) { MainViewModel.shortcutMediaPath.value = null }
         }
 
-        DlnaReceiverOverlay()
-        MainDialogs()
+        if (!appLocked) {
+            DlnaReceiverOverlay()
+            MainDialogs()
+        }
         if (isDebugBuild()) {
             DebugCornerBadge(Modifier.align(Alignment.TopStart))
         }

@@ -166,4 +166,9 @@
     <string name="legacy_data_upgrade_delete_prompt">इंपोर्ट किए गए डेटा की पुरानी प्रतिलिपियाँ हटाएँ? इंपोर्ट किया गया डेटा ऐप में उपलब्ध रहेगा।</string>
     <string name="source_code">सोर्स कोड</string>
     <string name="based_on_plainapp">PlainApp पर आधारित, मुक्त सॉफ़्टवेयर (AGPL-3.0)</string>
+    <string name="app_lock">App lock</string>
+    <string name="app_lock_desc">Asks for your fingerprint, face or phone PIN when you open the app or after a minute away from it.</string>
+    <string name="app_lock_locked">Trasvase is locked</string>
+    <string name="app_lock_unlock">Unlock</string>
+    <string name="app_lock_needs_screen_lock">First set a PIN, pattern or password as your phone’s screen lock.</string>
 </resources>
