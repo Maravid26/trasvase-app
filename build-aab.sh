@@ -39,5 +39,5 @@ EOF
 # the unused github flavor.
 ./gradlew :app:bundleGoogleRelease || err_and_exit "build failed"
 
-BUILD_FILE="PlainApp-$(getVersionName)-Google-Play.aab"
+BUILD_FILE="Trasvase-$(getVersionName)-Google-Play.aab"
 mv ./app/build/outputs/bundle/googleRelease/app-google-release.aab $BUILD_FILE

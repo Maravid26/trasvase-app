@@ -1,6 +1,5 @@
 package com.ismartcoding.plain.ui.media
 
-import com.ismartcoding.plain.Constants
 import com.ismartcoding.plain.i18n.*
 import androidx.compose.foundation.layout.RowScope
 import androidx.compose.material3.MaterialTheme
@@ -125,7 +124,7 @@ internal fun RowScope.TextFilePageActions(
             when (type) {
                 TextFileType.APP_LOG.name -> exportLogsAsync()
                 TextFileType.CHAT.name -> shareFile(path)
-                TextFileType.CRASH_REPORT.name -> shareFile(path, email = Constants.SUPPORT_EMAIL, subject = "Crash Report - PlainApp")
+                TextFileType.CRASH_REPORT.name -> shareFile(path, subject = "Crash Report - Trasvase")
             }
         }
     } else {

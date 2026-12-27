@@ -57,13 +57,13 @@ EOF
 
 # Build arm64-v8a APK (64-bit, for modern devices)
 ./gradlew assembleGithubRelease || err_and_exit "assembleGithubRelease failed"
-BUILD_FILE="PlainApp-$(getVersionName)-64bit-Recommended.apk"
+BUILD_FILE="Trasvase-$(getVersionName)-64bit-Recommended.apk"
 mv ./app/build/outputs/apk/github/release/app-github-release.apk ./$BUILD_FILE
 
 # Build armeabi-v7a APK (no clean: Gradle input tracking re-runs only what
 # the ABI switch affects, shared-module compile outputs stay up to date)
 ./gradlew assembleGithubRelease -PabiFilters=armeabi-v7a || err_and_exit "assembleGithubRelease armeabi-v7a failed"
-ARMV7_BUILD_FILE="PlainApp-$(getVersionName)-Old-32bit.apk"
+ARMV7_BUILD_FILE="Trasvase-$(getVersionName)-Old-32bit.apk"
 mv ./app/build/outputs/apk/github/release/app-github-release.apk ./$ARMV7_BUILD_FILE
 
 assert_apk_abi "$BUILD_FILE" arm64-v8a armeabi-v7a

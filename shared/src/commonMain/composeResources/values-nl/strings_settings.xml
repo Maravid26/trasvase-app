@@ -31,7 +31,7 @@
     <string name="language_desc">Engels, Chinees en meer</string>
     <string name="backup_restore">Back-up &amp; herstellen</string>
     <string name="backup">Back-up</string>
-    <string name="backup_desc">Back-up maken of PlainApp-gegevens herstellen</string>
+    <string name="backup_desc">Back-up maken of Trasvase-gegevens herstellen</string>
     <string name="developer_settings">Ontwikkelaarsopties</string>
     <string name="features">Functies</string>
     <string name="system">Systeemstandaard</string>
@@ -51,7 +51,7 @@
     <string name="keywords">Sleutelwoorden</string>
     <string name="name">Naam</string>
     <string name="sort_by_random">Willekeurig sorteren</string>
-    <string name="welcome_text">Welkom! U kunt eenvoudig tekst, afbeeldingen en video's naar deze pagina sturen en ze op uw computer bekijken.\nAls u problemen ondervindt, aarzel dan niet om een e-mail te sturen naar support@plainapp.app voor hulp of neem deel aan onze Discord-discussie op: https://discord.gg/RQWcS6DEEe.</string>
+    <string name="welcome_text">Welkom! U kunt eenvoudig tekst, afbeeldingen en video's naar deze pagina sturen en ze op uw computer bekijken.</string>
     <string name="donation">Donatie</string>
     <string name="logs">Logboeken</string>
     <string name="primary_color_hint">Zoals #666666 of 666666</string>
@@ -65,7 +65,6 @@
     <string name="customize_features">Functies aanpassen</string>
     <string name="auto_check_update">Automatisch controleren op updates</string>
     <string name="auto_check_update_desc">Automatisch controleren op nieuwe versies bij het openen van de app</string>
-    <string name="donation_desc">PlainApp is gratis, open source en gebouwd door één ontwikkelaar. Als het je tijd bespaart, overweeg dan een koffie te kopen.</string>
     <string name="drag_number_to_reorder_list">Sleep het nummer om de lijst te herordenen</string>
     <string name="client_connected">Client verbonden</string>
     <string name="clients_online">%1$d client(s) online</string>
@@ -73,8 +72,6 @@
     <string name="download_update_failed">Download mislukt</string>
     <string name="download_on_github">Downloaden via GitHub</string>
     <string name="official">OFFICIEEL</string>
-    <string name="official_website_title">Verken het PlainApp-ecosysteem</string>
-    <string name="official_website_desc">PlainApp is een open-sourceproject. Bezoek onze officiële website om de desktopclient, functies en routekaarten te verkennen.</string>
     <string name="simulate_crash">Crash simuleren</string>
     <string name="simulate_crash_desc">Een testcrash activeren om te controleren of het crashrapport werkt</string>
     <string name="ui_components">UI-componenten</string>
@@ -124,7 +121,6 @@
     <string name="ble_advertising_running">Adverteren actief</string>
     <string name="ble_client_id">Client-ID</string>
     <string name="ble_service_uuid">Service-UUID</string>
-    <string name="donation_title">Steun de ontwikkeling van PlainApp</string>
     <string name="buy_me_a_coffee">Trakteer me op een koffie</string>
     <string name="allow_any_host">Elke host toestaan</string>
     <string name="allow_any_host_desc">Cross-originverzoeken van elke website accepteren.</string>
@@ -167,4 +163,6 @@
     <string name="legacy_data_upgrade_error">De bewerking kon niet worden voltooid. Probeer het opnieuw.</string>
     <string name="legacy_data_upgrade_delete">Oude gegevens verwijderen</string>
     <string name="legacy_data_upgrade_delete_prompt">De oude kopieën van de geïmporteerde gegevens verwijderen? Je geïmporteerde gegevens blijven beschikbaar in de app.</string>
+    <string name="source_code">Broncode</string>
+    <string name="based_on_plainapp">Gebaseerd op PlainApp, vrije software (AGPL-3.0)</string>
 </resources>

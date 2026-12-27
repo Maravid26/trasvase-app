@@ -19,7 +19,7 @@
     <string name="make_sure_devices_same_network">Certifique-se de que outros dispositivos estão na mesma rede e são detectáveis</string>
     <string name="show_qr_code">Mostrar código QR</string>
     <string name="pair_via_qr_title">Emparelhar via código QR</string>
-    <string name="pair_via_qr_desc">Abra o PlainApp em outro dispositivo, toque no botão de digitalizar e escaneie este código QR para emparelhar.</string>
+    <string name="pair_via_qr_desc">Abra o Trasvase em outro dispositivo, toque no botão de digitalizar e escaneie este código QR para emparelhar.</string>
     <string name="pair_with_device">Emparelhar com %1$s</string>
     <string name="confirm_pair_with_device">Deseja emparelhar com %1$s?</string>
     <string name="qr_pair_request_sent">Solicitação de pareamento enviada. Confirme no computador.</string>
@@ -138,7 +138,7 @@
     <string name="delivery_status">Status de entrega</string>
     <string name="delivery_status_summary">%1$d / %2$d entregue</string>
     <string name="resend_selected">Reenviar selecionados</string>
-    <string name="pairing_check_other_device">Abra o PlainApp no outro dispositivo e compare os códigos de emparelhamento dos dois dispositivos.</string>
+    <string name="pairing_check_other_device">Abra o Trasvase no outro dispositivo e compare os códigos de emparelhamento dos dois dispositivos.</string>
     <string name="pairing_allow_matching_code">Toque em “%1$s” apenas se os códigos coincidirem.</string>
     <string name="pairing_compare_code">Só permita o emparelhamento se os códigos coincidirem.</string>
     <string name="chat_markdown">Markdown</string>
@@ -203,9 +203,9 @@
     <string name="nearby_bluetooth_full_control_title">O controle total não está disponível via Bluetooth</string>
     <string name="nearby_bluetooth_full_control_message">Conecte os dois dispositivos à mesma rede local e tente novamente. Para parear via Bluetooth, selecione “%1$s”.</string>
     <string name="nearby_full_control_unavailable">Controle total indisponível</string>
-    <string name="nearby_full_control_offline">O outro dispositivo está off-line. Verifique se ele está conectado à rede, abra o PlainApp nele e tente novamente.</string>
-    <string name="nearby_full_control_remote_access_disabled">O acesso remoto está desativado no outro dispositivo. Ative-o no PlainApp desse dispositivo e tente novamente.</string>
-    <string name="nearby_remote_access_unknown">Não foi possível verificar o acesso remoto. Mantenha o PlainApp aberto no outro dispositivo e tente novamente.</string>
+    <string name="nearby_full_control_offline">O outro dispositivo está off-line. Verifique se ele está conectado à rede, abra o Trasvase nele e tente novamente.</string>
+    <string name="nearby_full_control_remote_access_disabled">O acesso remoto está desativado no outro dispositivo. Ative-o no Trasvase desse dispositivo e tente novamente.</string>
+    <string name="nearby_remote_access_unknown">Não foi possível verificar o acesso remoto. Mantenha o Trasvase aberto no outro dispositivo e tente novamente.</string>
     <string name="pairing_identity_changed">A chave pública do dispositivo mudou, possivelmente após uma reinstalação. Compare a impressão digital completa antes de confiar.</string>
     <string name="pairing_trust">Confiar</string>
     <string name="nearby_bluetooth_unavailable">Não é possível detectar dispositivos Bluetooth</string>
@@ -224,7 +224,7 @@
     <string name="pair_continue">Continuar</string>
     <string name="pairing_rejected">A solicitação de emparelhamento foi recusada.</string>
     <string name="pairing_too_many_attempts">Muitas tentativas de emparelhamento. Tente novamente em um minuto.</string>
-    <string name="pairing_waiting_for_confirmation">Permita esta solicitação no PlainApp no outro dispositivo.</string>
+    <string name="pairing_waiting_for_confirmation">Permita esta solicitação no Trasvase no outro dispositivo.</string>
     <string name="choose_storage_location">Escolher local de armazenamento</string>
     <string name="folder_picker_root">Pasta raiz</string>
     <string name="folder_picker_no_subfolders_selectable">Nenhuma subpasta. Você ainda pode escolher esta pasta.</string>

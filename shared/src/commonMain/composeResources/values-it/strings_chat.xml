@@ -19,7 +19,7 @@
     <string name="make_sure_devices_same_network">Assicurati che altri dispositivi siano sulla stessa rete e rilevabili</string>
     <string name="show_qr_code">Mostra codice QR</string>
     <string name="pair_via_qr_title">Associa tramite codice QR</string>
-    <string name="pair_via_qr_desc">Apri PlainApp su un altro dispositivo, tocca il pulsante di scansione e scansiona questo codice QR per associare i dispositivi.</string>
+    <string name="pair_via_qr_desc">Apri Trasvase su un altro dispositivo, tocca il pulsante di scansione e scansiona questo codice QR per associare i dispositivi.</string>
     <string name="pair_with_device">Associa con %1$s</string>
     <string name="confirm_pair_with_device">Vuoi associare con %1$s?</string>
     <string name="qr_pair_request_sent">Richiesta di associazione inviata. Conferma sul computer.</string>
@@ -138,7 +138,7 @@
     <string name="delivery_status">Stato di consegna</string>
     <string name="delivery_status_summary">%1$d / %2$d consegnati</string>
     <string name="resend_selected">Reinvia selezionati</string>
-    <string name="pairing_check_other_device">Apri PlainApp sull’altro dispositivo e confronta i codici di associazione dei due dispositivi.</string>
+    <string name="pairing_check_other_device">Apri Trasvase sull’altro dispositivo e confronta i codici di associazione dei due dispositivi.</string>
     <string name="pairing_allow_matching_code">Tocca «%1$s» solo se i codici coincidono.</string>
     <string name="pairing_compare_code">Consenti l’associazione solo se i codici coincidono.</string>
     <string name="chat_markdown">Markdown</string>
@@ -203,9 +203,9 @@
     <string name="nearby_bluetooth_full_control_title">Controllo completo non disponibile tramite Bluetooth</string>
     <string name="nearby_bluetooth_full_control_message">Connetti entrambi i dispositivi alla stessa rete locale e riprova. Per associarli tramite Bluetooth, seleziona “%1$s”.</string>
     <string name="nearby_full_control_unavailable">Controllo completo non disponibile</string>
-    <string name="nearby_full_control_offline">L’altro dispositivo è offline. Verifica che sia connesso alla rete, poi apri PlainApp su quel dispositivo e riprova.</string>
-    <string name="nearby_full_control_remote_access_disabled">L’accesso remoto è disattivato sull’altro dispositivo. Attivalo in PlainApp su quel dispositivo e riprova.</string>
-    <string name="nearby_remote_access_unknown">Impossibile verificare l’accesso remoto. Lascia PlainApp aperta sull’altro dispositivo e riprova.</string>
+    <string name="nearby_full_control_offline">L’altro dispositivo è offline. Verifica che sia connesso alla rete, poi apri Trasvase su quel dispositivo e riprova.</string>
+    <string name="nearby_full_control_remote_access_disabled">L’accesso remoto è disattivato sull’altro dispositivo. Attivalo in Trasvase su quel dispositivo e riprova.</string>
+    <string name="nearby_remote_access_unknown">Impossibile verificare l’accesso remoto. Lascia Trasvase aperta sull’altro dispositivo e riprova.</string>
     <string name="pairing_identity_changed">La chiave pubblica del dispositivo è cambiata, forse dopo una reinstallazione. Confronta tutta la sua impronta prima di considerarlo attendibile.</string>
     <string name="pairing_trust">Considera attendibile</string>
     <string name="nearby_bluetooth_unavailable">Impossibile rilevare dispositivi Bluetooth</string>
@@ -224,7 +224,7 @@
     <string name="pair_continue">Continua</string>
     <string name="pairing_rejected">La richiesta di abbinamento è stata rifiutata.</string>
     <string name="pairing_too_many_attempts">Troppi tentativi di abbinamento. Riprova tra un minuto.</string>
-    <string name="pairing_waiting_for_confirmation">Consenti questa richiesta in PlainApp sull’altro dispositivo.</string>
+    <string name="pairing_waiting_for_confirmation">Consenti questa richiesta in Trasvase sull’altro dispositivo.</string>
     <string name="choose_storage_location">Scegli posizione di archiviazione</string>
     <string name="folder_picker_root">Cartella principale</string>
     <string name="folder_picker_no_subfolders_selectable">Nessuna sottocartella. Puoi comunque scegliere questa cartella.</string>

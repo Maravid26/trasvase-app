@@ -24,7 +24,7 @@ class TestScriptTargetGuardTest {
     fun noScriptHardcodesTheAppPackage() {
         val offenders = scripts().filter { file ->
             val text = file.readText()
-            Regex("""com\.ismartcoding\.plain(?:\.(?:debug|acceptance|navtest))?(?![\w.])""").containsMatchIn(text)
+            Regex("""(?:com\.ismartcoding\.plain|app\.trasvase\.android)(?:\.(?:debug|acceptance|navtest))?(?![\w.])""").containsMatchIn(text)
         }
         assertTrue(
             "these scripts name the app package literally; source test-lib.sh and use \$PACKAGE: " +
@@ -42,7 +42,7 @@ class TestScriptTargetGuardTest {
             .start()
         val output = process.inputStream.bufferedReader().use { it.readText() }
         assertEquals(output, 0, process.waitFor())
-        assertEquals("com.ismartcoding.plain.debug", output)
+        assertEquals("app.trasvase.android.debug", output)
     }
 
     @Test

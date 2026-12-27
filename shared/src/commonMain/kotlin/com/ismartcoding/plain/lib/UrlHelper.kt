@@ -1,6 +1,8 @@
 package com.ismartcoding.plain.lib
 
 object UrlHelper {
+    const val SOURCE_CODE_URL = "https://github.com/Maravid26/trasvase-app"
+
     /**
      * Build `scheme://host[:port][/path]`. The port is omitted when it is the
      * scheme default (http: 80, https/wss: 443).
@@ -12,10 +14,10 @@ object UrlHelper {
     }
 
     fun getPolicyUrl(): String {
-        return "https://plainapp.app/privacy"
+        return "$SOURCE_CODE_URL/blob/main/PRIVACY.md"
     }
 
     fun getTermsUrl(): String {
-        return "https://plainapp.app/terms"
+        return "$SOURCE_CODE_URL/blob/main/TERMS.md"
     }
 }

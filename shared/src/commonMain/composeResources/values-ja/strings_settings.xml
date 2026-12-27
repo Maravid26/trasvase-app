@@ -31,7 +31,7 @@
     <string name="language_desc">英語、中国語、その他</string>
     <string name="backup_restore">バックアップ＆復元</string>
     <string name="backup">バックアップ</string>
-    <string name="backup_desc">PlainAppのデータをバックアップまたは復元します</string>
+    <string name="backup_desc">Trasvaseのデータをバックアップまたは復元します</string>
     <string name="developer_settings">開発者設定</string>
     <string name="features">機能</string>
     <string name="system">システムデフォルト</string>
@@ -51,7 +51,7 @@
     <string name="keywords">キーワード</string>
     <string name="name">名前</string>
     <string name="sort_by_random">ランダムに並べ替え</string>
-    <string name="welcome_text">ようこそ！このページにテキスト、画像、動画を簡単に送信し、コンピュータで表示することができます。\n問題が発生した場合は、お手伝いが必要な場合はsupport@plainapp.appにメールを送信するか、次のDiscordのディスカッションに参加してください：https://discord.gg/RQWcS6DEEe。</string>
+    <string name="welcome_text">ようこそ！このページにテキスト、画像、動画を簡単に送信し、コンピュータで表示することができます。</string>
     <string name="donation">寄付</string>
     <string name="logs">ログ</string>
     <string name="primary_color_hint">#666666のように入力してください</string>
@@ -65,7 +65,6 @@
     <string name="customize_features">機能をカスタマイズ</string>
     <string name="auto_check_update">自動でアップデートを確認</string>
     <string name="auto_check_update_desc">アプリ起動時に自動で新しいバージョンを確認する</string>
-    <string name="donation_desc">PlainApp は無料のオープンソースアプリで、一人の開発者が作っています。使って役に立ったと思ったら、コーヒー一杯をご支援いただけると嬉しいです。</string>
     <string name="drag_number_to_reorder_list">番号をドラッグしてリストを並べ替え</string>
     <string name="client_connected">クライアントが接続しました</string>
     <string name="clients_online">%1$d クライアントがオンライン</string>
@@ -73,8 +72,6 @@
     <string name="download_update_failed">ダウンロードに失敗しました</string>
     <string name="download_on_github">GitHubでダウンロード</string>
     <string name="official">公式</string>
-    <string name="official_website_title">PlainApp エコシステムを探索</string>
-    <string name="official_website_desc">PlainApp はオープンソースプロジェクトです。公式ウェブサイトにアクセスして、デスクトップクライアント、機能、ロードマップをご確認ください。</string>
     <string name="simulate_crash">クラッシュをシミュレート</string>
     <string name="simulate_crash_desc">クラッシュレポートが機能することを確認するため、テストクラッシュをトリガーします</string>
     <string name="ui_components">UIコンポーネント</string>
@@ -124,7 +121,6 @@
     <string name="ble_advertising_running">アドバタイズ実行中</string>
     <string name="ble_client_id">クライアントID</string>
     <string name="ble_service_uuid">サービス UUID</string>
-    <string name="donation_title">PlainAppの開発をサポート</string>
     <string name="buy_me_a_coffee">コーヒーをおごる</string>
     <string name="allow_any_host">任意のホストを許可</string>
     <string name="allow_any_host_desc">すべてのウェブサイトからのクロスオリジンリクエストを許可します。</string>
@@ -167,4 +163,6 @@
     <string name="legacy_data_upgrade_error">処理を完了できませんでした。再試行してください。</string>
     <string name="legacy_data_upgrade_delete">古いデータを削除</string>
     <string name="legacy_data_upgrade_delete_prompt">インポートしたデータの古いコピーを削除しますか？インポート済みのデータは引き続きアプリで利用できます。</string>
+    <string name="source_code">ソースコード</string>
+    <string name="based_on_plainapp">PlainApp をベースにした自由ソフトウェア (AGPL-3.0)</string>
 </resources>

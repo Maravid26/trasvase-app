@@ -18,7 +18,7 @@ plugins {
     alias(libs.plugins.play.publisher)
 }
 
-val plainApplicationId = "com.ismartcoding.plain"
+val plainApplicationId = "app.trasvase.android"
 val plainDebugSuffix = ".debug"
 val keystoreProperties = Properties()
 rootProject.file("keystore.properties").let {
@@ -46,9 +46,9 @@ android {
                 else -> 0
             }
 
-        val vCode = 757
+        val vCode = 100
         versionCode = vCode - singleAbiNum
-        versionName = "4.0.17"
+        versionName = "1.0.0"
 
         ndk {
             //noinspection ChromeOsAbiSupport
@@ -283,7 +283,7 @@ val rustPackages = listOf("debug" to "dev", "release" to "release").associate { 
 androidComponents.onVariants { variant ->
     val expectedId = if (variant.buildType == "debug") plainApplicationId + plainDebugSuffix else plainApplicationId
     check(variant.applicationId.get() == expectedId) {
-        "${variant.name} must use the PlainApp application ID: $expectedId"
+        "${variant.name} must use the Trasvase application ID: $expectedId"
     }
     val nativePackage = rustPackages.getValue(requireNotNull(variant.buildType))
     variant.sources.jniLibs?.addGeneratedSourceDirectory(nativePackage, PackageNativeFiles::outputDirectory)

@@ -31,7 +31,7 @@
     <string name="language_desc">Inglese, cinese e altro</string>
     <string name="backup_restore">Backup e ripristino</string>
     <string name="backup">Backup</string>
-    <string name="backup_desc">Effettua il backup o ripristina i dati di PlainApp</string>
+    <string name="backup_desc">Effettua il backup o ripristina i dati di Trasvase</string>
     <string name="developer_settings">Impostazioni sviluppatore</string>
     <string name="features">Caratteristiche</string>
     <string name="system">Predefinito del sistema</string>
@@ -51,7 +51,7 @@
     <string name="keywords">Parole chiave</string>
     <string name="name">Nome</string>
     <string name="sort_by_random">Ordina per caso</string>
-    <string name="welcome_text">Benvenuto! Puoi facilmente inviare testi, immagini e video su questa pagina e visualizzarli sul tuo computer.\nSe incontri problemi, non esitare a inviare una e-mail a support@plainapp.app per assistenza o unirti alla nostra discussione su Discord su: https://discord.gg/RQWcS6DEEe.</string>
+    <string name="welcome_text">Benvenuto! Puoi facilmente inviare testi, immagini e video su questa pagina e visualizzarli sul tuo computer.</string>
     <string name="donation">Donazione</string>
     <string name="logs">Log</string>
     <string name="primary_color_hint">Come #666666 o 666666</string>
@@ -65,7 +65,6 @@
     <string name="customize_features">Personalizza funzionalità</string>
     <string name="auto_check_update">Controlla aggiornamenti automaticamente</string>
     <string name="auto_check_update_desc">Controlla automaticamente le nuove versioni all'avvio dell'app</string>
-    <string name="donation_desc">PlainApp è gratuita, open source e sviluppata da un solo sviluppatore. Se ti fa risparmiare tempo, considera di offrirmi un caffè.</string>
     <string name="drag_number_to_reorder_list">Trascina il numero per riordinare l'elenco</string>
     <string name="client_connected">Client connesso</string>
     <string name="clients_online">%1$d client online</string>
@@ -73,8 +72,6 @@
     <string name="download_update_failed">Download non riuscito</string>
     <string name="download_on_github">Scarica su GitHub</string>
     <string name="official">UFFICIALE</string>
-    <string name="official_website_title">Esplora l&apos;Ecosistema di PlainApp</string>
-    <string name="official_website_desc">PlainApp è un progetto open source. Visita il nostro sito ufficiale per esplorare il client desktop, le funzionalità e le roadmap.</string>
     <string name="simulate_crash">Simula crash</string>
     <string name="simulate_crash_desc">Attiva un crash di prova per verificare che il rapporto di crash funzioni</string>
     <string name="ui_components">Componenti UI</string>
@@ -124,7 +121,6 @@
     <string name="ble_advertising_running">Advertising in esecuzione</string>
     <string name="ble_client_id">ID client</string>
     <string name="ble_service_uuid">UUID del servizio</string>
-    <string name="donation_title">Sostieni lo sviluppo di PlainApp</string>
     <string name="buy_me_a_coffee">Offrimi un caffè</string>
     <string name="allow_any_host">Consenti qualsiasi host</string>
     <string name="allow_any_host_desc">Accetta richieste cross-origin da qualsiasi sito web.</string>
@@ -167,4 +163,6 @@
     <string name="legacy_data_upgrade_error">Impossibile completare l’operazione. Riprova.</string>
     <string name="legacy_data_upgrade_delete">Elimina vecchi dati</string>
     <string name="legacy_data_upgrade_delete_prompt">Eliminare le vecchie copie dei dati importati? I dati importati restano disponibili nell’app.</string>
+    <string name="source_code">Codice sorgente</string>
+    <string name="based_on_plainapp">Basato su PlainApp, software libero (AGPL-3.0)</string>
 </resources>

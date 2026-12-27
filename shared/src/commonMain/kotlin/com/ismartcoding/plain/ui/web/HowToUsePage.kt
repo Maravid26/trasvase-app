@@ -12,6 +12,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
 import androidx.navigation.NavHostController
 import com.ismartcoding.plain.features.web.WebHelper
+import com.ismartcoding.plain.lib.UrlHelper
 import com.ismartcoding.plain.i18n.*
 import com.ismartcoding.plain.ui.base.*
 import com.ismartcoding.plain.ui.components.StepItem
@@ -21,7 +22,7 @@ import com.ismartcoding.plain.ui.theme.PlainTheme
 import org.jetbrains.compose.resources.StringResource
 import org.jetbrains.compose.resources.stringResource
 
-private const val TROUBLESHOOTING_GUIDE_URL = "https://plainapp.app/docs/troubleshooting"
+private const val TROUBLESHOOTING_GUIDE_URL = "${UrlHelper.SOURCE_CODE_URL}/issues"
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable

@@ -31,7 +31,7 @@
     <string name="language_desc">Английский, китайский и другие</string>
     <string name="backup_restore">Резервное копирование и восстановление</string>
     <string name="backup">Резервное копирование</string>
-    <string name="backup_desc">Создание резервной копии или восстановление данных PlainApp</string>
+    <string name="backup_desc">Создание резервной копии или восстановление данных Trasvase</string>
     <string name="developer_settings">Настройки разработчика</string>
     <string name="features">Функции</string>
     <string name="system">Системная по умолчанию</string>
@@ -51,7 +51,7 @@
     <string name="keywords">Ключевые слова</string>
     <string name="name">Имя</string>
     <string name="sort_by_random">Сортировать случайно</string>
-    <string name="welcome_text">Добро пожаловать! Вы можете легко отправлять текст, изображения и видео на эту страницу и просматривать их на своем компьютере.\nЕсли у вас возникнут проблемы, не стесняйтесь отправить электронное письмо на адрес support@plainapp.app для получения помощи или присоединиться к нашей дискуссии в Discord по адресу: https://discord.gg/RQWcS6DEEe.</string>
+    <string name="welcome_text">Добро пожаловать! Вы можете легко отправлять текст, изображения и видео на эту страницу и просматривать их на своем компьютере.</string>
     <string name="donation">Пожертвование</string>
     <string name="logs">Логи</string>
     <string name="primary_color_hint">Как #666666 или 666666</string>
@@ -65,7 +65,6 @@
     <string name="customize_features">Настроить функции</string>
     <string name="auto_check_update">Автоматическая проверка обновлений</string>
     <string name="auto_check_update_desc">Автоматически проверять наличие новых версий при запуске приложения</string>
-    <string name="donation_desc">PlainApp — бесплатное приложение с открытым исходным кодом, созданное одним разработчиком. Если оно экономит ваше время, рассмотрите возможность угостить меня кофе.</string>
     <string name="drag_number_to_reorder_list">Перетащите номер, чтобы изменить порядок списка</string>
     <string name="client_connected">Клиент подключен</string>
     <string name="clients_online">%1$d клиент(а/ов) онлайн</string>
@@ -73,8 +72,6 @@
     <string name="download_update_failed">Ошибка загрузки</string>
     <string name="download_on_github">Скачать на GitHub</string>
     <string name="official">ОФИЦИАЛЬНО</string>
-    <string name="official_website_title">Исследуйте экосистему PlainApp</string>
-    <string name="official_website_desc">PlainApp — проект с открытым исходным кодом. Посетите наш официальный сайт, чтобы ознакомиться с клиентом для ПК, функциями и планами развития.</string>
     <string name="simulate_crash">Симулировать сбой</string>
     <string name="simulate_crash_desc">Запустить тестовый сбой для проверки работы отчета о сбоях</string>
     <string name="ui_components">Компоненты интерфейса</string>
@@ -124,7 +121,6 @@
     <string name="ble_advertising_running">Advertising работает</string>
     <string name="ble_client_id">ID клиента</string>
     <string name="ble_service_uuid">UUID службы</string>
-    <string name="donation_title">Поддержите разработку PlainApp</string>
     <string name="buy_me_a_coffee">Купите мне кофе</string>
     <string name="allow_any_host">Разрешить любой узел</string>
     <string name="allow_any_host_desc">Принимать кросс-доменные запросы с любого сайта.</string>
@@ -167,4 +163,6 @@
     <string name="legacy_data_upgrade_error">Не удалось завершить операцию. Попробуйте снова.</string>
     <string name="legacy_data_upgrade_delete">Удалить старые данные</string>
     <string name="legacy_data_upgrade_delete_prompt">Удалить старые копии импортированных данных? Импортированные данные останутся доступны в приложении.</string>
+    <string name="source_code">Исходный код</string>
+    <string name="based_on_plainapp">На основе PlainApp, свободное ПО (AGPL-3.0)</string>
 </resources>

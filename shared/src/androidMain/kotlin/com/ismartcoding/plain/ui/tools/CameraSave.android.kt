@@ -16,7 +16,7 @@ internal actual suspend fun saveCameraMedia(movie: Path, photo: Boolean) {
         put(MediaStore.MediaColumns.DISPLAY_NAME, if (photo) movie.name.removeSuffix(".mp4") + ".jpg" else movie.name)
         put(MediaStore.MediaColumns.MIME_TYPE, if (photo) "image/jpeg" else "video/mp4")
         if (Build.VERSION.SDK_INT >= 29) {
-            put(MediaStore.MediaColumns.RELATIVE_PATH, Environment.DIRECTORY_DCIM + "/PlainApp")
+            put(MediaStore.MediaColumns.RELATIVE_PATH, Environment.DIRECTORY_DCIM + "/Trasvase")
             put(MediaStore.MediaColumns.IS_PENDING, 1)
         }
     }

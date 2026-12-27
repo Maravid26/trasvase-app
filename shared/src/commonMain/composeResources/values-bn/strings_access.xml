@@ -2,14 +2,14 @@
 <resources>
     <string name="access_choose_folder">ফোল্ডার আবার বেছে নিন</string>
     <string name="access_photos_request_help">সিস্টেমের ছবি ও ভিডিও এখানে দেখাতে অ্যাক্সেসের অনুমতি দিন।</string>
-    <string name="access_photos_settings_help">সিস্টেম সেটিংসে PlainApp-কে ছবি ও ভিডিও অ্যাক্সেস করার অনুমতি দিন।</string>
+    <string name="access_photos_settings_help">সিস্টেম সেটিংসে Trasvase-কে ছবি ও ভিডিও অ্যাক্সেস করার অনুমতি দিন।</string>
     <string name="access_photos_restricted_help">স্ক্রিন টাইম বা ডিভাইস ব্যবস্থাপনা ছবির অ্যাক্সেস সীমিত করেছে। ডিভাইস প্রশাসকের কাছে অনুমতি চান।</string>
-    <string name="access_photos_limited_help">PlainApp আপনার কিছু ছবি ও ভিডিও দেখাতে পারে। আরও দেখতে সেটিংসে অ্যাক্সেসের অনুমতি দিন।</string>
+    <string name="access_photos_limited_help">Trasvase আপনার কিছু ছবি ও ভিডিও দেখাতে পারে। আরও দেখতে সেটিংসে অ্যাক্সেসের অনুমতি দিন।</string>
     <string name="photo_access_settings">ছবির অ্যাক্সেস সেটিংস</string>
     <string name="photo_full_access_hint">সব ছবি ও ভিডিও দেখতে সেটিংসে সম্পূর্ণ অ্যাক্সেস নির্বাচন করুন।</string>
     <string name="access_add_folder_help">ফাইল কপি না করে সংগীত, ভিডিও ও ডকুমেন্ট দেখাতে একটি ফোল্ডার নির্বাচন করুন।</string>
     <string name="access_folder_unavailable_help">ফোল্ডারটি সরানো হয়েছে বা অ্যাক্সেসের মেয়াদ শেষ হয়ে থাকতে পারে। ফাইলস অ্যাপে আবার নির্বাচন করুন।</string>
-    <string name="access_files_help">ছবি, ভিডিও, সংগীত ও ডকুমেন্ট দেখাতে সিস্টেম সেটিংসে PlainApp-কে ফাইল পরিচালনা করার অনুমতি দিন।</string>
+    <string name="access_files_help">ছবি, ভিডিও, সংগীত ও ডকুমেন্ট দেখাতে সিস্টেম সেটিংসে Trasvase-কে ফাইল পরিচালনা করার অনুমতি দিন।</string>
     <string name="access_feature_help">সিস্টেমের অনুমতি প্রয়োজন। অনুমতি দিতে সুইচ চালু করুন।</string>
     <string name="access_settings_title">দূরবর্তী অ্যাক্সেস সেটিংস</string>
     <string name="access_settings_description">দূরবর্তী ক্লায়েন্ট ফোনের কোন ডেটা ও বৈশিষ্ট্য ব্যবহার করতে পারবে তা বেছে নিন।</string>
@@ -44,7 +44,7 @@
     <string name="hardware_camera_description">পেয়ার করা ডিভাইসগুলোকে এই ক্যামেরা ব্যবহারের অনুমতি দিন।</string>
     <string name="camera_switch_lens">ক্যামেরা বদলান</string>
     <string name="camera_unavailable">ক্যামেরা অনুপলব্ধ</string>
-    <string name="camera_retry_hint">%1$s-এ PlainApp খোলা রাখুন এবং ক্যামেরার অনুমতি ও নেটওয়ার্ক সংযোগ পরীক্ষা করুন।</string>
+    <string name="camera_retry_hint">%1$s-এ Trasvase খোলা রাখুন এবং ক্যামেরার অনুমতি ও নেটওয়ার্ক সংযোগ পরীক্ষা করুন।</string>
     <string name="camera_photo">ছবি</string>
     <string name="camera_video">ভিডিও</string>
     <string name="camera_save_failed">ফটো লাইব্রেরিতে সংরক্ষণ করা যায়নি। অনুমতি ও খালি স্টোরেজ পরীক্ষা করুন।</string>

@@ -19,7 +19,7 @@
     <string name="make_sure_devices_same_network">Zorg ervoor dat andere apparaten op hetzelfde netwerk zijn en vindbaar zijn</string>
     <string name="show_qr_code">QR-code tonen</string>
     <string name="pair_via_qr_title">Koppelen via QR-code</string>
-    <string name="pair_via_qr_desc">Open PlainApp op een ander apparaat, tik op de scanknop en scan deze QR-code om te koppelen.</string>
+    <string name="pair_via_qr_desc">Open Trasvase op een ander apparaat, tik op de scanknop en scan deze QR-code om te koppelen.</string>
     <string name="pair_with_device">Koppelen met %1$s</string>
     <string name="confirm_pair_with_device">Wil je koppelen met %1$s?</string>
     <string name="qr_pair_request_sent">Koppelingsverzoek verzonden. Bevestig het op je computer.</string>
@@ -138,7 +138,7 @@
     <string name="delivery_status">Leveringsstatus</string>
     <string name="delivery_status_summary">%1$d / %2$d geleverd</string>
     <string name="resend_selected">Geselecteerde opnieuw verzenden</string>
-    <string name="pairing_check_other_device">Open PlainApp op het andere apparaat en vergelijk de koppelingscodes van beide apparaten.</string>
+    <string name="pairing_check_other_device">Open Trasvase op het andere apparaat en vergelijk de koppelingscodes van beide apparaten.</string>
     <string name="pairing_allow_matching_code">Tik alleen op ‘%1$s’ als de codes overeenkomen.</string>
     <string name="pairing_compare_code">Sta koppelen alleen toe als de codes overeenkomen.</string>
     <string name="chat_markdown">Markdown</string>
@@ -203,9 +203,9 @@
     <string name="nearby_bluetooth_full_control_title">Volledige controle is niet beschikbaar via Bluetooth</string>
     <string name="nearby_bluetooth_full_control_message">Verbind beide apparaten met hetzelfde lokale netwerk en probeer het opnieuw. Kies ‘%1$s’ om via Bluetooth te koppelen.</string>
     <string name="nearby_full_control_unavailable">Volledige controle niet beschikbaar</string>
-    <string name="nearby_full_control_offline">Het andere apparaat is offline. Controleer of het met het netwerk is verbonden, open PlainApp op dat apparaat en probeer het opnieuw.</string>
-    <string name="nearby_full_control_remote_access_disabled">Externe toegang is uitgeschakeld op het andere apparaat. Schakel die daar in PlainApp in en probeer het opnieuw.</string>
-    <string name="nearby_remote_access_unknown">Externe toegang kon niet worden gecontroleerd. Laat PlainApp op het andere apparaat open en probeer het opnieuw.</string>
+    <string name="nearby_full_control_offline">Het andere apparaat is offline. Controleer of het met het netwerk is verbonden, open Trasvase op dat apparaat en probeer het opnieuw.</string>
+    <string name="nearby_full_control_remote_access_disabled">Externe toegang is uitgeschakeld op het andere apparaat. Schakel die daar in Trasvase in en probeer het opnieuw.</string>
+    <string name="nearby_remote_access_unknown">Externe toegang kon niet worden gecontroleerd. Laat Trasvase op het andere apparaat open en probeer het opnieuw.</string>
     <string name="pairing_identity_changed">De openbare apparaatsleutel is gewijzigd, mogelijk door een herinstallatie. Vergelijk de volledige vingerafdruk voordat je het apparaat vertrouwt.</string>
     <string name="pairing_trust">Vertrouwen</string>
     <string name="nearby_bluetooth_unavailable">Geen Bluetooth-apparaten vindbaar</string>
@@ -224,7 +224,7 @@
     <string name="pair_continue">Doorgaan</string>
     <string name="pairing_rejected">Het koppelverzoek is geweigerd.</string>
     <string name="pairing_too_many_attempts">Te veel koppelpogingen. Probeer het over een minuut opnieuw.</string>
-    <string name="pairing_waiting_for_confirmation">Sta dit verzoek toe in PlainApp op het andere apparaat.</string>
+    <string name="pairing_waiting_for_confirmation">Sta dit verzoek toe in Trasvase op het andere apparaat.</string>
     <string name="choose_storage_location">Opslaglocatie kiezen</string>
     <string name="folder_picker_root">Hoofdmap</string>
     <string name="folder_picker_no_subfolders_selectable">Geen submappen. Je kunt deze map nog wel kiezen.</string>
