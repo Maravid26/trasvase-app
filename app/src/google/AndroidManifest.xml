@@ -4,4 +4,10 @@
     <uses-permission android:name="android.permission.SEND_SMS" tools:node="remove" />
     <uses-permission android:name="android.permission.READ_CALL_LOG" tools:node="remove" />
     <uses-permission android:name="android.permission.WRITE_CALL_LOG" tools:node="remove" />
+
+    <!-- Play Protect bloquea las instalaciones fuera de Play que declaran SMS, accesibilidad o lectura de notificaciones. -->
+    <application>
+        <service android:name=".services.PlainAccessibilityService" tools:node="remove" />
+        <service android:name=".services.PNotificationListenerService" tools:node="remove" />
+    </application>
 </manifest>
