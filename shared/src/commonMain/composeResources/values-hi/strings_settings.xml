@@ -164,4 +164,6 @@
     <string name="legacy_data_upgrade_error">कार्रवाई पूरी नहीं हो सकी। फिर से कोशिश करें।</string>
     <string name="legacy_data_upgrade_delete">पुराना डेटा हटाएँ</string>
     <string name="legacy_data_upgrade_delete_prompt">इंपोर्ट किए गए डेटा की पुरानी प्रतिलिपियाँ हटाएँ? इंपोर्ट किया गया डेटा ऐप में उपलब्ध रहेगा।</string>
+    <string name="source_code">सोर्स कोड</string>
+    <string name="based_on_plainapp">PlainApp पर आधारित, मुक्त सॉफ़्टवेयर (AGPL-3.0)</string>
 </resources>

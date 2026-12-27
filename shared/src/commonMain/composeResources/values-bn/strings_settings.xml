@@ -163,4 +163,6 @@
     <string name="legacy_data_upgrade_error">কাজটি সম্পন্ন করা যায়নি। আবার চেষ্টা করুন।</string>
     <string name="legacy_data_upgrade_delete">পুরোনো ডেটা মুছুন</string>
     <string name="legacy_data_upgrade_delete_prompt">ইমপোর্ট করা ডেটার পুরোনো কপিগুলো মুছে ফেলবেন? ইমপোর্ট করা ডেটা অ্যাপে থাকবে।</string>
+    <string name="source_code">সোর্স কোড</string>
+    <string name="based_on_plainapp">PlainApp-এর উপর ভিত্তি করে তৈরি, মুক্ত সফটওয়্যার (AGPL-3.0)</string>
 </resources>

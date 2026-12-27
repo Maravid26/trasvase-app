@@ -163,4 +163,6 @@
     <string name="legacy_data_upgrade_error">تعذّر إكمال العملية. حاول مرة أخرى.</string>
     <string name="legacy_data_upgrade_delete">حذف البيانات القديمة</string>
     <string name="legacy_data_upgrade_delete_prompt">هل تريد حذف النسخ القديمة من البيانات التي استوردتها؟ ستبقى بياناتك المستوردة متاحة في التطبيق.</string>
+    <string name="source_code">الشفرة المصدرية</string>
+    <string name="based_on_plainapp">مبني على PlainApp، برمجية حرة (AGPL-3.0)</string>
 </resources>

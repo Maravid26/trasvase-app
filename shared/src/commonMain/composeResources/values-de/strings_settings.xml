@@ -163,4 +163,6 @@
     <string name="legacy_data_upgrade_error">Der Vorgang konnte nicht abgeschlossen werden. Versuche es erneut.</string>
     <string name="legacy_data_upgrade_delete">Alte Daten löschen</string>
     <string name="legacy_data_upgrade_delete_prompt">Die alten Kopien der importierten Daten löschen? Deine importierten Daten bleiben in der App verfügbar.</string>
+    <string name="source_code">Quellcode</string>
+    <string name="based_on_plainapp">Basiert auf PlainApp, freie Software (AGPL-3.0)</string>
 </resources>

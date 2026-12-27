@@ -163,4 +163,6 @@
     <string name="legacy_data_upgrade_error">İşlem tamamlanamadı. Tekrar deneyin.</string>
     <string name="legacy_data_upgrade_delete">Eski verileri sil</string>
     <string name="legacy_data_upgrade_delete_prompt">İçe aktardığınız verilerin eski kopyaları silinsin mi? İçe aktarılan veriler uygulamada kullanılabilir kalır.</string>
+    <string name="source_code">Kaynak kodu</string>
+    <string name="based_on_plainapp">PlainApp tabanlı özgür yazılım (AGPL-3.0)</string>
 </resources>

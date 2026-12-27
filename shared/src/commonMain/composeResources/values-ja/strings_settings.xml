@@ -163,4 +163,6 @@
     <string name="legacy_data_upgrade_error">処理を完了できませんでした。再試行してください。</string>
     <string name="legacy_data_upgrade_delete">古いデータを削除</string>
     <string name="legacy_data_upgrade_delete_prompt">インポートしたデータの古いコピーを削除しますか？インポート済みのデータは引き続きアプリで利用できます。</string>
+    <string name="source_code">ソースコード</string>
+    <string name="based_on_plainapp">PlainApp をベースにした自由ソフトウェア (AGPL-3.0)</string>
 </resources>

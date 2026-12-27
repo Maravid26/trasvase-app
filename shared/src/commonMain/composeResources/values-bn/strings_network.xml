@@ -26,7 +26,7 @@
     <string name="fix">ঠিক করুন</string>
     <string name="security">নিরাপত্তা</string>
     <string name="http_server_ok">HTTP সার্ভার ঠিকভাবে চলছে।</string>
-    <string name="http_server_error">HTTP সার্ভার চালানো হয়নি। Trasvase পুনরায় চালিয়ে দেখুন এবং আবার চেষ্টা করুন। HTTP বা HTTPS পোর্ট দখল করা অন্য কোন অ্যাপস নেই সেটা নিশ্চিত করুন। সমস্যা অবিরত থাকলে, দয়া করে আইসমার্টকোডিং@gmail.com এ যোগাযোগ করে সমস্যার বিশদ বিবরণ সরবরাহ করুন।</string>
+    <string name="http_server_error">HTTP সার্ভার চালানো হয়নি। Trasvase পুনরায় চালিয়ে দেখুন এবং আবার চেষ্টা করুন। HTTP বা HTTPS পোর্ট দখল করা অন্য কোন অ্যাপস নেই সেটা নিশ্চিত করুন।</string>
     <string name="relaunch_app">পুনরায় চালু করুন</string>
     <string name="require_confirmation">নিশ্চিত প্রয়োজন</string>
     <string name="desktop_access">ডেস্কটপ অ্যাক্সেস</string>

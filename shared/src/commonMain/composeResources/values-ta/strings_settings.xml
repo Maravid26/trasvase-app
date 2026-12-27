@@ -163,4 +163,6 @@
     <string name="legacy_data_upgrade_error">செயல்பாட்டை முடிக்க முடியவில்லை. மீண்டும் முயலவும்.</string>
     <string name="legacy_data_upgrade_delete">பழைய தரவை நீக்கவும்</string>
     <string name="legacy_data_upgrade_delete_prompt">இறக்குமதி செய்த தரவின் பழைய நகல்களை நீக்கவா? இறக்குமதி செய்த தரவு செயலியில் தொடர்ந்து கிடைக்கும்.</string>
+    <string name="source_code">மூலக் குறியீடு</string>
+    <string name="based_on_plainapp">PlainApp அடிப்படையிலான கட்டற்ற மென்பொருள் (AGPL-3.0)</string>
 </resources>

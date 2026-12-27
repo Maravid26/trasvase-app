@@ -163,4 +163,6 @@
     <string name="legacy_data_upgrade_error">Không thể hoàn tất thao tác. Hãy thử lại.</string>
     <string name="legacy_data_upgrade_delete">Xóa dữ liệu cũ</string>
     <string name="legacy_data_upgrade_delete_prompt">Xóa các bản sao cũ của dữ liệu đã nhập? Dữ liệu đã nhập vẫn khả dụng trong ứng dụng.</string>
+    <string name="source_code">Mã nguồn</string>
+    <string name="based_on_plainapp">Dựa trên PlainApp, phần mềm tự do (AGPL-3.0)</string>
 </resources>

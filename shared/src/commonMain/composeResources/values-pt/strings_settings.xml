@@ -163,4 +163,6 @@
     <string name="legacy_data_upgrade_error">Não foi possível concluir a operação. Tente novamente.</string>
     <string name="legacy_data_upgrade_delete">Excluir dados antigos</string>
     <string name="legacy_data_upgrade_delete_prompt">Excluir as cópias antigas dos dados importados? Seus dados importados continuarão disponíveis no app.</string>
+    <string name="source_code">Código-fonte</string>
+    <string name="based_on_plainapp">Baseado no PlainApp, software livre (AGPL-3.0)</string>
 </resources>

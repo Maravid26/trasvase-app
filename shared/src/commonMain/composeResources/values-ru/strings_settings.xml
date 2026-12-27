@@ -163,4 +163,6 @@
     <string name="legacy_data_upgrade_error">Не удалось завершить операцию. Попробуйте снова.</string>
     <string name="legacy_data_upgrade_delete">Удалить старые данные</string>
     <string name="legacy_data_upgrade_delete_prompt">Удалить старые копии импортированных данных? Импортированные данные останутся доступны в приложении.</string>
+    <string name="source_code">Исходный код</string>
+    <string name="based_on_plainapp">На основе PlainApp, свободное ПО (AGPL-3.0)</string>
 </resources>

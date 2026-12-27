@@ -163,4 +163,6 @@
     <string name="legacy_data_upgrade_error">操作未能完成，请重试。</string>
     <string name="legacy_data_upgrade_delete">删除旧数据</string>
     <string name="legacy_data_upgrade_delete_prompt">删除已导入数据的旧副本？导入的数据仍可在新版应用中使用。</string>
+    <string name="source_code">源代码</string>
+    <string name="based_on_plainapp">基于 PlainApp 的自由软件 (AGPL-3.0)</string>
 </resources>

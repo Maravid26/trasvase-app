@@ -163,4 +163,6 @@
     <string name="legacy_data_upgrade_error">De bewerking kon niet worden voltooid. Probeer het opnieuw.</string>
     <string name="legacy_data_upgrade_delete">Oude gegevens verwijderen</string>
     <string name="legacy_data_upgrade_delete_prompt">De oude kopieën van de geïmporteerde gegevens verwijderen? Je geïmporteerde gegevens blijven beschikbaar in de app.</string>
+    <string name="source_code">Broncode</string>
+    <string name="based_on_plainapp">Gebaseerd op PlainApp, vrije software (AGPL-3.0)</string>
 </resources>
