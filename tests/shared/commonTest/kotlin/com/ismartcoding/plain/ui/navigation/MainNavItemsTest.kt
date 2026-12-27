@@ -5,7 +5,7 @@ import kotlin.test.assertEquals
 
 class MainNavItemsTest {
     @Test
-    fun settings_is_the_last_root_tab() {
-        assertEquals(listOf(1, 2, 3, 0), mainNavItems.map { it.index })
+    fun root_tabs_are_home_content_and_devices() {
+        assertEquals(listOf(0, 2, 1), mainNavItems.map { it.index })
     }
 }

@@ -211,4 +211,9 @@
     <string name="mirror_checking">Shizuku controleren…</string>
     <string name="mirror_unavailable">Shizuku niet beschikbaar</string>
     <string name="mirror_accessibility">Toegankelijkheid gebruiken</string>
+    <string name="content">Inhoud</string>
+    <string name="link_connected">Verbonden met je pc</string>
+    <string name="link_connected_desc">Via je wifi, zonder cloud</string>
+    <string name="link_ready">Klaar om te verbinden</string>
+    <string name="link_off">Toegang vanaf pc staat uit</string>
 </resources>

@@ -211,4 +211,9 @@
     <string name="mirror_checking">正在檢查 Shizuku…</string>
     <string name="mirror_unavailable">Shizuku 無法使用</string>
     <string name="mirror_accessibility">使用無障礙功能</string>
+    <string name="content">內容</string>
+    <string name="link_connected">已連線到電腦</string>
+    <string name="link_connected_desc">透過您的 Wi-Fi，不經過雲端</string>
+    <string name="link_ready">可以連線</string>
+    <string name="link_off">電腦存取已關閉</string>
 </resources>

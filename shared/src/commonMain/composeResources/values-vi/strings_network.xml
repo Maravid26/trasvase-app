@@ -211,4 +211,9 @@
     <string name="mirror_checking">Đang kiểm tra Shizuku…</string>
     <string name="mirror_unavailable">Shizuku không khả dụng</string>
     <string name="mirror_accessibility">Sử dụng trợ năng</string>
+    <string name="content">Nội dung</string>
+    <string name="link_connected">Đã kết nối với máy tính</string>
+    <string name="link_connected_desc">Qua Wi-Fi của bạn, không qua đám mây</string>
+    <string name="link_ready">Sẵn sàng kết nối</string>
+    <string name="link_off">Truy cập từ máy tính đang tắt</string>
 </resources>

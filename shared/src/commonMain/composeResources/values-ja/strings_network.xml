@@ -211,4 +211,9 @@
     <string name="mirror_checking">Shizuku を確認中…</string>
     <string name="mirror_unavailable">Shizuku を利用できません</string>
     <string name="mirror_accessibility">ユーザー補助を使用</string>
+    <string name="content">コンテンツ</string>
+    <string name="link_connected">パソコンに接続中</string>
+    <string name="link_connected_desc">Wi-Fi 経由、クラウド不要</string>
+    <string name="link_ready">接続の準備ができました</string>
+    <string name="link_off">パソコンからのアクセスはオフです</string>
 </resources>

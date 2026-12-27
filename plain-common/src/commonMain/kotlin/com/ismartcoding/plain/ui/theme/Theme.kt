@@ -21,14 +21,18 @@ fun AppTheme(useDarkTheme: Boolean, amoledDarkTheme: Boolean = false, content: @
                 amoledDarkTheme -> AmoledColors
                 else -> DarkColors
             },
-            typography = ContentTypography,
+            typography = contentTypography(),
             shapes = Shapes,
             content = content,
         )
     }
 }
 
-val BrandPrimary = Color(0xFF4F5F9E)
+val BrandPrimary = Color(0xFF0B5F5B)
+
+val ColorScheme.linkCard: Color
+    @Composable @ReadOnlyComposable
+    get() = if (LocalDarkTheme.current) Color(0xFF124F4C) else Color(0xFF0B4442)
 
 val ColorScheme.green: Color
     @Composable @ReadOnlyComposable
@@ -54,7 +58,7 @@ val ColorScheme.filledButtonContent: Color
 
 val ColorScheme.backgroundNormal: Color
     @Composable @ReadOnlyComposable
-    get() = if (LocalDarkTheme.current) Color(0xFF1C1B1F) else Color(0xFFFFFBFE)
+    get() = if (LocalDarkTheme.current) Color(0xFF0E1B1B) else Color(0xFFE6EFED)
 
 val ColorScheme.cardBackgroundNormal: Color
     @Composable @ReadOnlyComposable
@@ -79,7 +83,7 @@ val ColorScheme.cardBackgroundActive: Color
 val ColorScheme.circleBackground: Color
     @Composable @ReadOnlyComposable
     get() {
-        val base = if (LocalDarkTheme.current) Color(0xFF2C2C2E) else Color(0xFFFFFFFF)
+        val base = if (LocalDarkTheme.current) Color(0xFF1D302F) else Color(0xFFFFFFFF)
         val host = LocalFloatingHostColor.current
         return if (host == base) this.surfaceBright else base
     }
@@ -99,18 +103,18 @@ val ColorScheme.greenPill: Color
 val ColorScheme.primaryPill: Color
     @Composable @ReadOnlyComposable
     get() = if (LocalDarkTheme.current) {
-        Color(0x33B8C4FF)
+        Color(0xFF1F5551)
     } else {
-        Color(0xFFDDE2F9)
+        Color(0xFFCFE8E2)
     }
 
 val ColorScheme.waveInactiveColor: Color
     @Composable @ReadOnlyComposable
-    get() = if (LocalDarkTheme.current) Color(0xFF48484A) else Color(0xFFE5E5EA)
+    get() = if (LocalDarkTheme.current) Color(0xFF2C4341) else Color(0xFFD3E0DD)
 
 val ColorScheme.badgeBorderColor: Color
     @Composable @ReadOnlyComposable
-    get() = if (LocalDarkTheme.current) Color(0xFF1C1C1E) else Color(0xFFFFFFFF)
+    get() = if (LocalDarkTheme.current) Color(0xFF0E1B1B) else Color(0xFFFFFFFF)
 
 val ColorScheme.searchHighlight: Color
     @Composable @ReadOnlyComposable

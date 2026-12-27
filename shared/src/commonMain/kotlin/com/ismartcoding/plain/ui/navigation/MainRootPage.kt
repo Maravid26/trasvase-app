@@ -33,11 +33,12 @@ internal fun MainRootPage(
 ) {
     val selectedTab by MainViewModel.currentRootTab
     val onTabSelected = MainViewModel::selectRootTab
-    if (selectedTab == 0 || selectedTab == 3) {
+    PBackHandler(enabled = selectedTab == SEARCH_ROOT_TAB) { onTabSelected(0) }
+    if (selectedTab == 0 || selectedTab == SEARCH_ROOT_TAB) {
         CompositionLocalProvider(LocalContentSource provides ContentSource.Local) {
             when (selectedTab) {
                 0 -> HomePage(navController, updateVM, onTabSelected)
-                3 -> SearchPage(navController, audioQueueVM, globalSearchVM, onTabSelected = onTabSelected)
+                SEARCH_ROOT_TAB -> SearchPage(navController, audioQueueVM, globalSearchVM, onTabSelected = onTabSelected)
             }
         }
     } else if (loading || error != null || source == null) {

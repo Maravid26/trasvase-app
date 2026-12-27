@@ -211,4 +211,9 @@
     <string name="mirror_checking">Shizuku wird geprüft …</string>
     <string name="mirror_unavailable">Shizuku nicht verfügbar</string>
     <string name="mirror_accessibility">Bedienungshilfen verwenden</string>
+    <string name="content">Inhalte</string>
+    <string name="link_connected">Mit deinem PC verbunden</string>
+    <string name="link_connected_desc">Über dein WLAN, ohne Cloud</string>
+    <string name="link_ready">Bereit zum Verbinden</string>
+    <string name="link_off">PC-Zugriff ist aus</string>
 </resources>

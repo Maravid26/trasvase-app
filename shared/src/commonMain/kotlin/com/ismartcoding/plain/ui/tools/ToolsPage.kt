@@ -38,6 +38,7 @@ import com.ismartcoding.plain.i18n.casting_to
 import com.ismartcoding.plain.i18n.customize_features
 import com.ismartcoding.plain.i18n.launcher_shortcuts
 import com.ismartcoding.plain.ui.components.ActionButtonMoreWithMenu
+import com.ismartcoding.plain.ui.components.ActionButtonSearch
 import com.ismartcoding.plain.ui.components.ToastManager
 import com.ismartcoding.plain.ui.components.dismissKeyboardOnRelease
 import com.ismartcoding.plain.ui.components.rememberDismissKeyboard
@@ -48,6 +49,7 @@ import com.ismartcoding.plain.ui.base.VerticalSpace
 import com.ismartcoding.plain.ui.notes.components.QuickNoteCard
 import com.ismartcoding.plain.ui.navigation.Routing
 import com.ismartcoding.plain.ui.navigation.MainNavScaffold
+import com.ismartcoding.plain.ui.navigation.SEARCH_ROOT_TAB
 import com.ismartcoding.plain.ui.resources.Res as UiRes
 import com.ismartcoding.plain.ui.resources.tune as ui_drawable_tune
 import com.ismartcoding.plain.ui.resources.square_arrow_out_up_right as ui_drawable_square_arrow_out_up_right
@@ -92,6 +94,7 @@ fun ToolsPage(
             DeviceTopAppBar(
                 navController = navController,
                 actions = {
+                    ActionButtonSearch { onTabSelected(SEARCH_ROOT_TAB) }
                     if (source is com.ismartcoding.plain.rust.graphql.ContentSource.Local) ActionButtonMoreWithMenu(
                         icon = UiRes.drawable.ui_drawable_more_horiz,
                     ) { dismiss ->
