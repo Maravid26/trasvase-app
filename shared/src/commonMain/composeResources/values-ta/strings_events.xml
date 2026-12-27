@@ -25,4 +25,12 @@
     <string name="event_reason_password_setup_required">உள்நுழைவு கடவுச்சொல் அமைக்கப்படவில்லை</string>
     <string name="event_reason_internal_error">சேவையக உள் பிழை</string>
     <string name="event_view_raw">மூலத் தரவைக் காணவும்</string>
+    <string name="transfers">Transfer history</string>
+    <string name="transfers_empty">Files you send or receive will appear here for 90 days.</string>
+    <string name="transfers_clear_confirm">Clear the whole history? Your files will not be deleted.</string>
+    <string name="transfer_sent_to">Sent to %1$s</string>
+    <string name="transfer_sent_by_link">Sent through a share link</string>
+    <string name="transfer_received_from">Received from %1$s</string>
+    <string name="transfer_all_failed">Did not finish</string>
+    <string name="transfer_some_failed">Files that did not finish: %1$d</string>
 </resources>

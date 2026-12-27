@@ -32,6 +32,7 @@ import com.ismartcoding.plain.ui.tools.HomeFeaturesSelectionPage
 import com.ismartcoding.plain.ui.web.ClipboardHistoryPage
 import com.ismartcoding.plain.ui.web.DesktopAccessSettingsPage
 import com.ismartcoding.plain.ui.web.HardwareSharingSettingsPage
+import com.ismartcoding.plain.ui.home.TransfersPage
 import com.ismartcoding.plain.ui.web.HowToUsePage
 import com.ismartcoding.plain.ui.web.ReplaceSslCertificatePage
 import com.ismartcoding.plain.ui.web.WebSecurityPage
@@ -43,6 +44,7 @@ internal fun NavGraphBuilder.addMainSettingsPages(
     batterySettings: (@Composable () -> Unit)?,
 ) {
     composable<Routing.Events> { com.ismartcoding.plain.ui.settings.EventsPage(navController, viewModel { com.ismartcoding.plain.ui.settings.EventsViewModel() }) }
+    composable<Routing.Transfers> { TransfersPage(navController) }
     composable<Routing.Settings> { SettingsPage(navController, updateVM, peerVM) }
     composable<Routing.DarkTheme> { DarkThemePage(navController) }
     composable<Routing.AutoCheckUpdate> { AutoCheckUpdatePage(navController, updateVM) }

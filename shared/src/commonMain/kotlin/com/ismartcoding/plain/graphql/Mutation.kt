@@ -531,6 +531,11 @@ object Mutation {
         field = "exportAppLogs",
     )
 
+    fun clearTransfers(): GraphqlRequest<Boolean> = GraphqlRequest(
+        $$"mutation { clearTransfers }",
+        field = "clearTransfers",
+    )
+
     fun clearAppCache(): GraphqlRequest<Boolean> = GraphqlRequest(
         $$"mutation { clearAppCache }",
         field = "clearAppCache",

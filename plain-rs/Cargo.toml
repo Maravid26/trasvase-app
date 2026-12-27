@@ -8,16 +8,16 @@ name = "plain_rust"
 crate-type = ["cdylib", "staticlib"]
 
 [dependencies]
-plain-libs = { git = "https://github.com/plainhub/plain-core.git", branch = "main", default-features = false }
-plain-server = { git = "https://github.com/plainhub/plain-core.git", branch = "main", default-features = false, features = ["core", "http_transport"] }
-plain-rs = { git = "https://github.com/plainhub/plain-core.git", branch = "main", default-features = false, features = ["ai-image-search", "ble-native", "prefs"] }
+plain-libs = { git = "https://github.com/Maravid26/trasvase-core.git", rev = "c81cfc60d4b437ce24d0f08bf508846d014de3a0", default-features = false }
+plain-server = { git = "https://github.com/Maravid26/trasvase-core.git", rev = "c81cfc60d4b437ce24d0f08bf508846d014de3a0", default-features = false, features = ["core", "http_transport"] }
+plain-rs = { git = "https://github.com/Maravid26/trasvase-core.git", rev = "c81cfc60d4b437ce24d0f08bf508846d014de3a0", default-features = false, features = ["ai-image-search", "ble-native", "prefs"] }
 tokio = { version = "1", features = ["rt-multi-thread", "sync"] }
 
 [target.'cfg(target_os = "ios")'.dependencies]
-plain-server = { git = "https://github.com/plainhub/plain-core.git", branch = "main", default-features = false, features = ["media"] }
+plain-server = { git = "https://github.com/Maravid26/trasvase-core.git", rev = "c81cfc60d4b437ce24d0f08bf508846d014de3a0", default-features = false, features = ["media"] }
 
 [target.'cfg(target_os = "android")'.dependencies]
-plain-rs = { git = "https://github.com/plainhub/plain-core.git", branch = "main", default-features = false, features = ["media"] }
+plain-rs = { git = "https://github.com/Maravid26/trasvase-core.git", rev = "c81cfc60d4b437ce24d0f08bf508846d014de3a0", default-features = false, features = ["media"] }
 jni = "0.22"
 
 [profile.dev]

@@ -32,7 +32,12 @@ import com.ismartcoding.plain.i18n.retry
 import com.ismartcoding.plain.i18n.service_notification_prompt
 import com.ismartcoding.plain.i18n.grant_permission
 import com.ismartcoding.plain.i18n.system_alert_window_warning
+import com.ismartcoding.plain.i18n.transfers
 import com.ismartcoding.plain.i18n.vpn_web_conflict_warning
+import androidx.compose.foundation.clickable
+import com.ismartcoding.plain.ui.navigation.Routing
+import com.ismartcoding.plain.ui.resources.Res as UiRes
+import com.ismartcoding.plain.ui.resources.history as ui_drawable_history
 import com.ismartcoding.plain.lib.Channel
 import com.ismartcoding.plain.lib.sendEvent
 import com.ismartcoding.plain.platform.permissions.Permission
@@ -42,6 +47,7 @@ import com.ismartcoding.plain.ui.base.BottomSpace
 import com.ismartcoding.plain.ui.base.PAlert
 import com.ismartcoding.plain.ui.base.PAlertTextButton
 import com.ismartcoding.plain.ui.base.PCard
+import com.ismartcoding.plain.ui.base.PListItem
 import com.ismartcoding.plain.ui.base.TopSpace
 import com.ismartcoding.plain.ui.base.VerticalSpace
 import com.ismartcoding.plain.ui.base.pullrefresh.PullToRefresh
@@ -185,6 +191,15 @@ fun HomePage(
                     if (showVpnWarning || showNotificationWarning || showOverlayWarning) VerticalSpace(16.dp)
                     QuickAccess(features, Modifier.padding(horizontal = PlainTheme.PAGE_HORIZONTAL_MARGIN))
                     VerticalSpace(20.dp)
+                    PCard(modifier = Modifier.padding(horizontal = PlainTheme.PAGE_HORIZONTAL_MARGIN)) {
+                        PListItem(
+                            modifier = Modifier.clickable { navController.navigate(Routing.Transfers) },
+                            title = stringResource(Res.string.transfers),
+                            icon = UiRes.drawable.ui_drawable_history,
+                            showMore = true,
+                        )
+                    }
+                    VerticalSpace(16.dp)
                     PCard(modifier = Modifier.padding(horizontal = PlainTheme.PAGE_HORIZONTAL_MARGIN).testTag("http-service")) {
                         HttpServiceSection(
                             state = serviceState,
