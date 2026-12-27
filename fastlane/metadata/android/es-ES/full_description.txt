@@ -1,0 +1,6 @@
+Trasvase conecta tu móvil Android con el navegador del PC a través de tu wifi. No necesita cuenta y tus archivos no pasan por ninguna nube.
+
+Desde el PC puedes ver y descargar fotos, vídeos y música, gestionar archivos, subir contenido al móvil, consultar notas y ver la pantalla.
+
+Trasvase es software libre (AGPL-3.0), basado en PlainApp y no afiliado a ese proyecto.
+Código: https://github.com/Maravid26/trasvase-app

@@ -6,7 +6,7 @@ import unittest
 from xml.etree import ElementTree
 
 
-PACKAGE = "com.ismartcoding.plain.debug"
+PACKAGE = os.environ["PACKAGE"]
 
 
 def adb(*arguments):

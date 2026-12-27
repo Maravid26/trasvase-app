@@ -3,14 +3,14 @@
     android:height="24dp"
     android:viewportWidth="24"
     android:viewportHeight="24">
-    <group
-        android:scaleX="0.15"
-        android:scaleY="0.15"
-        android:translateX="-3.5"
-        android:translateY="-4.0">
-        <path
-            android:fillColor="#FFFFFFFF"
-            android:fillType="evenOdd"
-            android:pathData="M72,48 H112 C140,48 152,72 152,96 C152,120 140,144 112,144 H96 V152 C96,160 90,168 80,168 H76 C66,168 60,160 60,152 V60 C60,52 66,48 76,48 Z M104,96m-18,0a18,18 0,1 1,36 0a18,18 0,1 1,-36 0" />
-    </group>
+  <group
+      android:scaleX="0.22"
+      android:scaleY="0.22"
+      android:translateX="-1.2"
+      android:translateY="-1.2">
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:fillType="evenOdd"
+        android:pathData="M26,26 H50 A10,10 0 0 1 60,36 V84 A10,10 0 0 1 50,94 H26 A10,10 0 0 1 16,84 V36 A10,10 0 0 1 26,26 Z M54,42 H94 A10,10 0 0 1 104,52 V76 A10,10 0 0 1 94,86 H54 A10,10 0 0 1 44,76 V52 A10,10 0 0 1 54,42 Z"/>
+  </group>
 </vector>

@@ -19,7 +19,7 @@
     <string name="make_sure_devices_same_network">Stelle sicher, dass andere Geräte im selben Netzwerk sind und auffindbar sind</string>
     <string name="show_qr_code">QR-Code anzeigen</string>
     <string name="pair_via_qr_title">Per QR-Code koppeln</string>
-    <string name="pair_via_qr_desc">Öffne PlainApp auf einem anderen Gerät, tippe auf die Schaltfläche zum Scannen und scanne diesen QR-Code, um zu koppeln.</string>
+    <string name="pair_via_qr_desc">Öffne Trasvase auf einem anderen Gerät, tippe auf die Schaltfläche zum Scannen und scanne diesen QR-Code, um zu koppeln.</string>
     <string name="pair_with_device">Mit %1$s koppeln</string>
     <string name="confirm_pair_with_device">Möchtest du dich mit %1$s koppeln?</string>
     <string name="qr_pair_request_sent">Kopplungsanfrage gesendet. Bitte auf dem Computer bestätigen.</string>
@@ -138,7 +138,7 @@
     <string name="delivery_status">Zustellungsstatus</string>
     <string name="delivery_status_summary">%1$d / %2$d zugestellt</string>
     <string name="resend_selected">Ausgewählte erneut senden</string>
-    <string name="pairing_check_other_device">Öffne PlainApp auf dem anderen Gerät und vergleiche die Kopplungscodes beider Geräte.</string>
+    <string name="pairing_check_other_device">Öffne Trasvase auf dem anderen Gerät und vergleiche die Kopplungscodes beider Geräte.</string>
     <string name="pairing_allow_matching_code">Tippe nur auf „%1$s“, wenn die Codes übereinstimmen.</string>
     <string name="pairing_compare_code">Erlaube die Kopplung nur, wenn die Codes übereinstimmen.</string>
     <string name="chat_markdown">Markdown</string>
@@ -203,9 +203,9 @@
     <string name="nearby_bluetooth_full_control_title">Kein Vollzugriff über Bluetooth</string>
     <string name="nearby_bluetooth_full_control_message">Verbinde beide Geräte mit demselben lokalen Netzwerk und versuche es erneut. Wähle zum Koppeln über Bluetooth „%1$s“.</string>
     <string name="nearby_full_control_unavailable">Vollzugriff nicht verfügbar</string>
-    <string name="nearby_full_control_offline">Das andere Gerät ist offline. Prüfe, ob es mit dem Netzwerk verbunden ist, öffne dort PlainApp und versuche es erneut.</string>
-    <string name="nearby_full_control_remote_access_disabled">Der Fernzugriff ist auf dem anderen Gerät deaktiviert. Aktiviere ihn dort in PlainApp und versuche es erneut.</string>
-    <string name="nearby_remote_access_unknown">Der Fernzugriff konnte nicht geprüft werden. Lass PlainApp auf dem anderen Gerät geöffnet und versuche es erneut.</string>
+    <string name="nearby_full_control_offline">Das andere Gerät ist offline. Prüfe, ob es mit dem Netzwerk verbunden ist, öffne dort Trasvase und versuche es erneut.</string>
+    <string name="nearby_full_control_remote_access_disabled">Der Fernzugriff ist auf dem anderen Gerät deaktiviert. Aktiviere ihn dort in Trasvase und versuche es erneut.</string>
+    <string name="nearby_remote_access_unknown">Der Fernzugriff konnte nicht geprüft werden. Lass Trasvase auf dem anderen Gerät geöffnet und versuche es erneut.</string>
     <string name="pairing_identity_changed">Der öffentliche Geräteschlüssel hat sich geändert, möglicherweise durch eine Neuinstallation. Vor dem Vertrauen den vollständigen Fingerabdruck vergleichen.</string>
     <string name="pairing_trust">Vertrauen</string>
     <string name="nearby_bluetooth_unavailable">Keine Bluetooth-Geräte erkennbar</string>
@@ -224,7 +224,7 @@
     <string name="pair_continue">Weiter</string>
     <string name="pairing_rejected">Die Kopplungsanfrage wurde abgelehnt.</string>
     <string name="pairing_too_many_attempts">Zu viele Kopplungsversuche. Versuche es in einer Minute erneut.</string>
-    <string name="pairing_waiting_for_confirmation">Erlaube diese Anfrage in PlainApp auf dem anderen Gerät.</string>
+    <string name="pairing_waiting_for_confirmation">Erlaube diese Anfrage in Trasvase auf dem anderen Gerät.</string>
     <string name="choose_storage_location">Speicherort auswählen</string>
     <string name="folder_picker_root">Stammordner</string>
     <string name="folder_picker_no_subfolders_selectable">Keine Unterordner. Du kannst diesen Ordner trotzdem auswählen.</string>

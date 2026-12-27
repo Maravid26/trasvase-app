@@ -41,7 +41,7 @@ internal class CameraCapture(private val notify: (Boolean) -> Unit) {
         try {
             val now = clock.elapsedNow().inWholeMilliseconds
             val file = movie ?: CameraMovie(
-                cacheDirPath().toPath() / "PlainApp_${Clock.System.now().toEpochMilliseconds()}.mp4", turns,
+                cacheDirPath().toPath() / "Trasvase_${Clock.System.now().toEpochMilliseconds()}.mp4", turns,
             ).also {
                 movie = it
                 deadline = now + 6000

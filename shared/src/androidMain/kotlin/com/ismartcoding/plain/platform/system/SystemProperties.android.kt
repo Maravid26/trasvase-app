@@ -10,8 +10,6 @@ import com.ismartcoding.plain.platform.media.getDownloadsDirPath
 import com.ismartcoding.plain.platform.network.isWifiAwareSupported
 import com.ismartcoding.plain.rust.RustStartupConfig
 import com.ismartcoding.plain.rust.LegacyStorage
-import com.ismartcoding.plain.rust.StartupUpdateAssetRule
-import com.ismartcoding.plain.rust.StartupUpdateSource
 import kotlinx.serialization.json.JsonElement
 import kotlinx.serialization.json.JsonPrimitive
 import java.util.Locale as JavaLocale
@@ -46,19 +44,6 @@ internal actual fun createRustStartupConfig(): RustStartupConfig {
         systemMediaCatalog = true,
         systemMediaTrash = Build.VERSION.SDK_INT >= Build.VERSION_CODES.R,
         supportedAbis = Build.SUPPORTED_ABIS.toList(),
-        updateSource = if (buildChannel == AppChannelType.GITHUB.name) {
-            StartupUpdateSource(
-                url = "https://api.github.com/repos/plainhub/plain-app/releases/latest",
-                pageUrl = "https://github.com/plainhub/plain-app/releases/latest",
-                assets = listOf(
-                    StartupUpdateAssetRule(
-                        requiredAbis = listOf("arm64-v8a", "x86_64", "riscv64"),
-                        nameContains = "Recommended",
-                    ),
-                    StartupUpdateAssetRule(nameSuffix = "-Old-32bit.apk"),
-                ),
-            )
-        } else null,
         androidSdkVersion = Build.VERSION.SDK_INT,
         androidVersionCodeName = Build.VERSION.CODENAME,
         androidSecurityPatch = Build.VERSION.SECURITY_PATCH,

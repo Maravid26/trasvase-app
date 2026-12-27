@@ -2,14 +2,14 @@
 <resources>
     <string name="access_choose_folder">Ordner erneut auswählen</string>
     <string name="access_photos_request_help">Erlaube den Zugriff, um deine Systemfotos und -videos hier anzuzeigen.</string>
-    <string name="access_photos_settings_help">Erlaube PlainApp in den Systemeinstellungen den Zugriff auf Fotos und Videos.</string>
+    <string name="access_photos_settings_help">Erlaube Trasvase in den Systemeinstellungen den Zugriff auf Fotos und Videos.</string>
     <string name="access_photos_restricted_help">Bildschirmzeit oder Geräteverwaltung schränken den Fotozugriff ein. Bitte den Geräteadministrator, ihn zu erlauben.</string>
-    <string name="access_photos_limited_help">PlainApp kann nur einige deiner Fotos und Videos anzeigen. Erlaube in den Einstellungen den vollständigen Zugriff, um mehr zu sehen.</string>
+    <string name="access_photos_limited_help">Trasvase kann nur einige deiner Fotos und Videos anzeigen. Erlaube in den Einstellungen den vollständigen Zugriff, um mehr zu sehen.</string>
     <string name="photo_access_settings">Einstellungen für Fotozugriff</string>
     <string name="photo_full_access_hint">Wähle in den Einstellungen „Vollständiger Zugriff“, um alle Fotos und Videos zu sehen.</string>
     <string name="access_add_folder_help">Wähle einen Ordner, um seine Musik, Videos und Dokumente anzuzeigen, ohne die Dateien zu kopieren.</string>
     <string name="access_folder_unavailable_help">Der Ordner wurde möglicherweise verschoben oder die Zugriffsberechtigung ist abgelaufen. Wähle ihn unter Dateien erneut aus.</string>
-    <string name="access_files_help">Erlaube PlainApp in den Systemeinstellungen die Dateiverwaltung, um Bilder, Videos, Musik und Dokumente anzuzeigen.</string>
+    <string name="access_files_help">Erlaube Trasvase in den Systemeinstellungen die Dateiverwaltung, um Bilder, Videos, Musik und Dokumente anzuzeigen.</string>
     <string name="access_feature_help">Eine Systemberechtigung ist erforderlich. Aktiviere den Schalter, um sie zu erteilen.</string>
     <string name="access_settings_title">Fernzugriffseinstellungen</string>
     <string name="access_settings_description">Wähle, auf welche Telefondaten und Funktionen entfernte Clients zugreifen dürfen.</string>
@@ -44,7 +44,7 @@
     <string name="hardware_camera_description">Erlaube gekoppelten Geräten, diese Kamera zu verwenden.</string>
     <string name="camera_switch_lens">Kamera wechseln</string>
     <string name="camera_unavailable">Kamera nicht verfügbar</string>
-    <string name="camera_retry_hint">Lass PlainApp auf %1$s geöffnet und prüfe die Kameraberechtigung und die Netzwerkverbindung.</string>
+    <string name="camera_retry_hint">Lass Trasvase auf %1$s geöffnet und prüfe die Kameraberechtigung und die Netzwerkverbindung.</string>
     <string name="camera_photo">Foto</string>
     <string name="camera_video">Video</string>
     <string name="camera_save_failed">Speichern in der Fotomediathek fehlgeschlagen. Prüfe die Berechtigungen und den verfügbaren Speicherplatz.</string>

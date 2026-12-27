@@ -55,9 +55,9 @@
     <string name="scan_needs_camera_warning">Scanner heeft cameratoestemming nodig!</string>
     <string name="audio_notification_prompt">Om mediacontrols in het meldingencentrum te bekijken, verleen vriendelijk toestemming om pushmeldingen van de app te ontvangen.</string>
     <string name="call_phone_permission_required">Om telefoongesprekken via de app te maken, geef alsjeblieft toegang tot je telefoon.</string>
-    <string name="accessibility_service_description">PlainApp gebruikt deze toegankelijkheidsservice om afstandsbediening tijdens schermspiegeling mogelijk te maken. Het injecteert aanraakgebeurtenissen (tikken, vegen, scrollen) en navigatieacties (Terug, Start, Recent) die vanuit de webinterface worden verzonden.</string>
-    <string name="accessibility_service_label">PlainApp Afstandsbediening</string>
-    <string name="location_required_for_aware_chat">Op sommige Android-apparaten is locatiemachtiging vereist voor communicatie met apparaten in de buurt. PlainApp gebruikt uw locatie niet om u te volgen.</string>
+    <string name="accessibility_service_description">Trasvase gebruikt deze toegankelijkheidsservice om afstandsbediening tijdens schermspiegeling mogelijk te maken. Het injecteert aanraakgebeurtenissen (tikken, vegen, scrollen) en navigatieacties (Terug, Start, Recent) die vanuit de webinterface worden verzonden.</string>
+    <string name="accessibility_service_label">Trasvase Afstandsbediening</string>
+    <string name="location_required_for_aware_chat">Op sommige Android-apparaten is locatiemachtiging vereist voor communicatie met apparaten in de buurt. Trasvase gebruikt uw locatie niet om u te volgen.</string>
     <string name="go_to_settings">Naar instellingen</string>
     <string name="permission_denied_message">Toestemming geweigerd. Schakel deze in de instellingen in om deze functie te gebruiken.</string>
     <string name="service_notification_prompt">Sta de achtergrondmelding toe die Android vereist, zodat andere apparaten nog steeds verbinding kunnen maken met je telefoon.</string>

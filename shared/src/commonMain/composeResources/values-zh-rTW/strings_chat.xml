@@ -19,7 +19,7 @@
     <string name="make_sure_devices_same_network">確保其他裝置在同一網路中且可被發現</string>
     <string name="show_qr_code">顯示 QR 碼</string>
     <string name="pair_via_qr_title">透過 QR 碼配對</string>
-    <string name="pair_via_qr_desc">在另一台裝置上開啟 PlainApp，點擊掃描按鈕，然後掃描此 QR 碼進行配對。</string>
+    <string name="pair_via_qr_desc">在另一台裝置上開啟 Trasvase，點擊掃描按鈕，然後掃描此 QR 碼進行配對。</string>
     <string name="pair_with_device">與 %1$s 配對</string>
     <string name="confirm_pair_with_device">你要與 %1$s 配對嗎？</string>
     <string name="qr_pair_request_sent">配對請求已傳送，請在電腦上確認。</string>
@@ -141,7 +141,7 @@
     <string name="delivery_status">傳送狀態</string>
     <string name="delivery_status_summary">%1$d / %2$d 已送達</string>
     <string name="resend_selected">重新傳送選取</string>
-    <string name="pairing_check_other_device">請在另一台裝置上開啟 PlainApp，\n核對兩台裝置的配對碼。</string>
+    <string name="pairing_check_other_device">請在另一台裝置上開啟 Trasvase，\n核對兩台裝置的配對碼。</string>
     <string name="pairing_allow_matching_code">只有配對碼一致時，才點選「%1$s」。</string>
     <string name="pairing_compare_code">兩台裝置的配對碼一致才允許配對。</string>
     <string name="chat_markdown">Markdown</string>
@@ -206,9 +206,9 @@
     <string name="nearby_bluetooth_full_control_title">藍牙不支援完全控制</string>
     <string name="nearby_bluetooth_full_control_message">請將兩台裝置連上同一個區域網路後再試一次。透過藍牙配對時，請選擇「%1$s」。</string>
     <string name="nearby_full_control_unavailable">無法使用完整控制</string>
-    <string name="nearby_full_control_offline">對方裝置目前離線。請確認它已連上網路，並在對方裝置上開啟 PlainApp，再試一次。</string>
-    <string name="nearby_full_control_remote_access_disabled">對方裝置未開啟遠端存取。請在對方裝置的 PlainApp 中開啟後再試。</string>
-    <string name="nearby_remote_access_unknown">暫時無法確認對方的遠端存取狀態。請在對方裝置上開啟 PlainApp 後再試一次。</string>
+    <string name="nearby_full_control_offline">對方裝置目前離線。請確認它已連上網路，並在對方裝置上開啟 Trasvase，再試一次。</string>
+    <string name="nearby_full_control_remote_access_disabled">對方裝置未開啟遠端存取。請在對方裝置的 Trasvase 中開啟後再試。</string>
+    <string name="nearby_remote_access_unknown">暫時無法確認對方的遠端存取狀態。請在對方裝置上開啟 Trasvase 後再試一次。</string>
     <string name="pairing_identity_changed">對方公鑰已改變，可能重新安裝了應用程式。請核對完整指紋後再信任。</string>
     <string name="pairing_trust">信任</string>
     <string name="pairing_scan_qrcode">使用另一台手機掃碼，即可與這台手機配對。</string>
@@ -224,7 +224,7 @@
     <string name="pair_continue">繼續</string>
     <string name="pairing_rejected">配對要求已遭拒絕。</string>
     <string name="pairing_too_many_attempts">配對嘗試次數過多，請於一分鐘後再試。</string>
-    <string name="pairing_waiting_for_confirmation">請在另一台裝置的 PlainApp 中允許這項請求。</string>
+    <string name="pairing_waiting_for_confirmation">請在另一台裝置的 Trasvase 中允許這項請求。</string>
     <string name="choose_storage_location">選擇儲存位置</string>
     <string name="folder_picker_root">根目錄</string>
     <string name="folder_picker_no_subfolders_selectable">沒有子資料夾，仍可選擇目前的資料夾。</string>

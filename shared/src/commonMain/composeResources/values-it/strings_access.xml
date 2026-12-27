@@ -2,14 +2,14 @@
 <resources>
     <string name="access_choose_folder">Scegli di nuovo la cartella</string>
     <string name="access_photos_request_help">Consenti l’accesso per mostrare qui le foto e i video di sistema.</string>
-    <string name="access_photos_settings_help">Consenti a PlainApp di accedere a foto e video nelle impostazioni di sistema.</string>
+    <string name="access_photos_settings_help">Consenti a Trasvase di accedere a foto e video nelle impostazioni di sistema.</string>
     <string name="access_photos_restricted_help">Tempo di utilizzo o la gestione del dispositivo limita l’accesso alle foto. Chiedi all’amministratore del dispositivo di consentirlo.</string>
-    <string name="access_photos_limited_help">PlainApp può mostrare solo alcune delle tue foto e dei tuoi video. Per vederne di più, consenti l’accesso in Impostazioni.</string>
+    <string name="access_photos_limited_help">Trasvase può mostrare solo alcune delle tue foto e dei tuoi video. Per vederne di più, consenti l’accesso in Impostazioni.</string>
     <string name="photo_access_settings">Impostazioni di accesso alle foto</string>
     <string name="photo_full_access_hint">Per vedere tutte le foto e i video, scegli Accesso completo in Impostazioni.</string>
     <string name="access_add_folder_help">Scegli una cartella per mostrarne musica, video e documenti senza copiare i file.</string>
     <string name="access_folder_unavailable_help">La cartella potrebbe essere stata spostata o il suo accesso potrebbe essere scaduto. Sceglila di nuovo in File.</string>
-    <string name="access_files_help">Consenti a PlainApp di gestire i file nelle impostazioni di sistema per mostrare immagini, video, musica e documenti.</string>
+    <string name="access_files_help">Consenti a Trasvase di gestire i file nelle impostazioni di sistema per mostrare immagini, video, musica e documenti.</string>
     <string name="access_feature_help">È necessaria un’autorizzazione di sistema. Attiva l’interruttore per concederla.</string>
     <string name="access_settings_title">Impostazioni di accesso remoto</string>
     <string name="access_settings_description">Scegli a quali dati e funzioni del telefono possono accedere i client remoti.</string>
@@ -44,7 +44,7 @@
     <string name="hardware_camera_description">Consenti ai dispositivi associati di usare questa fotocamera.</string>
     <string name="camera_switch_lens">Cambia fotocamera</string>
     <string name="camera_unavailable">Fotocamera non disponibile</string>
-    <string name="camera_retry_hint">Mantieni PlainApp aperto su %1$s e verifica l’autorizzazione della fotocamera e la connessione di rete.</string>
+    <string name="camera_retry_hint">Mantieni Trasvase aperto su %1$s e verifica l’autorizzazione della fotocamera e la connessione di rete.</string>
     <string name="camera_photo">Foto</string>
     <string name="camera_video">Video</string>
     <string name="camera_save_failed">Impossibile salvare nella libreria foto. Verifica le autorizzazioni e lo spazio disponibile.</string>

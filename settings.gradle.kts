@@ -9,7 +9,7 @@ pluginManagement {
 plugins {
     id("org.gradle.toolchains.foojay-resolver-convention") version "1.0.0"
 }
-rootProject.name = "PlainApp"
+rootProject.name = "Trasvase"
 include(":app")
 include(":shared")
 include(":plain-common")

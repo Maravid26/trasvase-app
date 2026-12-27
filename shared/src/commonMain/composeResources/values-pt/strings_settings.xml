@@ -31,7 +31,7 @@
     <string name="language_desc">Inglês, Chinês e mais</string>
     <string name="backup_restore">Backup &amp; restauração</string>
     <string name="backup">Backup</string>
-    <string name="backup_desc">Fazer backup ou restaurar dados do PlainApp</string>
+    <string name="backup_desc">Fazer backup ou restaurar dados do Trasvase</string>
     <string name="developer_settings">Configurações de desenvolvedor</string>
     <string name="features">Recursos</string>
     <string name="system">Padrão do sistema</string>
@@ -51,7 +51,7 @@
     <string name="keywords">Palavras-chave</string>
     <string name="name">Nome</string>
     <string name="sort_by_random">Ordenar aleatoriamente</string>
-    <string name="welcome_text">Bem-vindo! Você pode facilmente enviar texto, imagens e vídeos para esta página e visualizá-los no seu computador.\nSe encontrar algum problema, não hesite em enviar um e-mail para support@plainapp.app para assistência ou junte-se à nossa discussão no Discord em: https://discord.gg/RQWcS6DEEe.</string>
+    <string name="welcome_text">Bem-vindo! Você pode facilmente enviar texto, imagens e vídeos para esta página e visualizá-los no seu computador.</string>
     <string name="donation">Doação</string>
     <string name="logs">Registros</string>
     <string name="primary_color_hint">Como #666666 ou 666666</string>
@@ -65,7 +65,6 @@
     <string name="customize_features">Personalizar funcionalidades</string>
     <string name="auto_check_update">Verificar atualizações automaticamente</string>
     <string name="auto_check_update_desc">Verificar automaticamente novas versões ao iniciar o aplicativo</string>
-    <string name="donation_desc">PlainApp é gratuito, de código aberto e desenvolvido por um único desenvolvedor. Se economiza o seu tempo, considere pagar um café.</string>
     <string name="drag_number_to_reorder_list">Arraste o número para reordenar a lista</string>
     <string name="client_connected">Cliente conectado</string>
     <string name="clients_online">%1$d cliente(s) online</string>
@@ -73,8 +72,6 @@
     <string name="download_update_failed">Falha no download</string>
     <string name="download_on_github">Baixar no GitHub</string>
     <string name="official">OFICIAL</string>
-    <string name="official_website_title">Explore o Ecossistema PlainApp</string>
-    <string name="official_website_desc">PlainApp é um projeto de código aberto. Visite nosso site oficial para explorar o cliente desktop, recursos e roteiros.</string>
     <string name="simulate_crash">Simular falha</string>
     <string name="simulate_crash_desc">Disparar uma falha de teste para verificar se o relatório de falhas funciona</string>
     <string name="ui_components">Componentes de UI</string>
@@ -124,7 +121,6 @@
     <string name="ble_advertising_running">Advertising em execução</string>
     <string name="ble_client_id">ID do cliente</string>
     <string name="ble_service_uuid">UUID de serviço</string>
-    <string name="donation_title">Apoie o desenvolvimento do PlainApp</string>
     <string name="buy_me_a_coffee">Me pague um café</string>
     <string name="allow_any_host">Permitir qualquer host</string>
     <string name="allow_any_host_desc">Aceitar solicitações de qualquer site.</string>

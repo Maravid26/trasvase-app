@@ -19,7 +19,7 @@
     <string name="make_sure_devices_same_network">Đảm bảo các thiết bị khác cùng mạng và có thể phát hiện được</string>
     <string name="show_qr_code">Hiển thị mã QR</string>
     <string name="pair_via_qr_title">Ghép đôi qua mã QR</string>
-    <string name="pair_via_qr_desc">Mở PlainApp trên thiết bị khác, nhấn nút quét và quét mã QR này để ghép đôi.</string>
+    <string name="pair_via_qr_desc">Mở Trasvase trên thiết bị khác, nhấn nút quét và quét mã QR này để ghép đôi.</string>
     <string name="pair_with_device">Ghép đôi với %1$s</string>
     <string name="confirm_pair_with_device">Bạn có muốn ghép đôi với %1$s không?</string>
     <string name="qr_pair_request_sent">Đã gửi yêu cầu ghép nối. Vui lòng xác nhận trên máy tính.</string>
@@ -138,7 +138,7 @@
     <string name="delivery_status">Trạng thái giao</string>
     <string name="delivery_status_summary">%1$d / %2$d đã giao</string>
     <string name="resend_selected">Gửi lại đã chọn</string>
-    <string name="pairing_check_other_device">Mở PlainApp trên thiết bị kia và so sánh mã ghép đôi trên hai thiết bị.</string>
+    <string name="pairing_check_other_device">Mở Trasvase trên thiết bị kia và so sánh mã ghép đôi trên hai thiết bị.</string>
     <string name="pairing_allow_matching_code">Chỉ nhấn “%1$s” nếu hai mã trùng nhau.</string>
     <string name="pairing_compare_code">Chỉ cho phép ghép đôi nếu hai mã trùng nhau.</string>
     <string name="chat_markdown">Markdown</string>
@@ -203,9 +203,9 @@
     <string name="nearby_bluetooth_full_control_title">Không thể điều khiển toàn bộ qua Bluetooth</string>
     <string name="nearby_bluetooth_full_control_message">Hãy kết nối cả hai thiết bị với cùng một mạng cục bộ rồi thử lại. Để ghép nối qua Bluetooth, hãy chọn “%1$s”.</string>
     <string name="nearby_full_control_unavailable">Không thể dùng toàn quyền điều khiển</string>
-    <string name="nearby_full_control_offline">Thiết bị kia đang ngoại tuyến. Hãy kiểm tra kết nối mạng, mở PlainApp trên thiết bị đó rồi thử lại.</string>
-    <string name="nearby_full_control_remote_access_disabled">Tính năng truy cập từ xa đang tắt trên thiết bị kia. Hãy bật tính năng này trong PlainApp trên thiết bị đó rồi thử lại.</string>
-    <string name="nearby_remote_access_unknown">Không kiểm tra được quyền truy cập từ xa. Hãy giữ PlainApp mở trên thiết bị kia và thử lại.</string>
+    <string name="nearby_full_control_offline">Thiết bị kia đang ngoại tuyến. Hãy kiểm tra kết nối mạng, mở Trasvase trên thiết bị đó rồi thử lại.</string>
+    <string name="nearby_full_control_remote_access_disabled">Tính năng truy cập từ xa đang tắt trên thiết bị kia. Hãy bật tính năng này trong Trasvase trên thiết bị đó rồi thử lại.</string>
+    <string name="nearby_remote_access_unknown">Không kiểm tra được quyền truy cập từ xa. Hãy giữ Trasvase mở trên thiết bị kia và thử lại.</string>
     <string name="pairing_identity_changed">Khóa công khai của thiết bị đã thay đổi, có thể do cài đặt lại ứng dụng. Hãy đối chiếu toàn bộ dấu vân tay trước khi tin cậy.</string>
     <string name="pairing_trust">Tin cậy</string>
     <string name="nearby_bluetooth_unavailable">Không thể tìm thiết bị Bluetooth</string>
@@ -224,7 +224,7 @@
     <string name="pair_continue">Tiếp tục</string>
     <string name="pairing_rejected">Yêu cầu ghép đôi đã bị từ chối.</string>
     <string name="pairing_too_many_attempts">Đã thử ghép đôi quá nhiều lần. Vui lòng thử lại sau một phút.</string>
-    <string name="pairing_waiting_for_confirmation">Hãy cho phép yêu cầu này trong PlainApp trên thiết bị kia.</string>
+    <string name="pairing_waiting_for_confirmation">Hãy cho phép yêu cầu này trong Trasvase trên thiết bị kia.</string>
     <string name="choose_storage_location">Chọn vị trí lưu trữ</string>
     <string name="folder_picker_root">Thư mục gốc</string>
     <string name="folder_picker_no_subfolders_selectable">Không có thư mục con. Bạn vẫn có thể chọn thư mục này.</string>

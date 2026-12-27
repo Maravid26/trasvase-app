@@ -2,14 +2,14 @@
 <resources>
     <string name="access_choose_folder">கோப்புறையை மீண்டும் தேர்ந்தெடுக்கவும்</string>
     <string name="access_photos_request_help">சாதனத்தின் படங்களையும் வீடியோக்களையும் இங்கே காட்ட அணுகலை அனுமதிக்கவும்.</string>
-    <string name="access_photos_settings_help">சாதன அமைப்புகளில் PlainApp படங்களையும் வீடியோக்களையும் அணுக அனுமதிக்கவும்.</string>
+    <string name="access_photos_settings_help">சாதன அமைப்புகளில் Trasvase படங்களையும் வீடியோக்களையும் அணுக அனுமதிக்கவும்.</string>
     <string name="access_photos_restricted_help">திரை நேரம் அல்லது சாதன மேலாண்மை படங்களுக்கான அணுகலைக் கட்டுப்படுத்துகிறது. அனுமதிக்குமாறு சாதன நிர்வாகியிடம் கேட்கவும்.</string>
-    <string name="access_photos_limited_help">PlainApp உங்கள் படங்கள் மற்றும் வீடியோக்களில் சிலவற்றை மட்டுமே காட்ட முடியும். மேலும் காண அமைப்புகளில் அணுகலை அனுமதிக்கவும்.</string>
+    <string name="access_photos_limited_help">Trasvase உங்கள் படங்கள் மற்றும் வீடியோக்களில் சிலவற்றை மட்டுமே காட்ட முடியும். மேலும் காண அமைப்புகளில் அணுகலை அனுமதிக்கவும்.</string>
     <string name="photo_access_settings">பட அணுகல் அமைப்புகள்</string>
     <string name="photo_full_access_hint">எல்லாப் படங்களையும் வீடியோக்களையும் காண அமைப்புகளில் முழு அணுகலைத் தேர்ந்தெடுக்கவும்.</string>
     <string name="access_add_folder_help">கோப்புகளை நகலெடுக்காமல் இசை, வீடியோக்கள் மற்றும் ஆவணங்களைக் காட்ட ஒரு கோப்புறையைத் தேர்ந்தெடுக்கவும்.</string>
     <string name="access_folder_unavailable_help">கோப்புறை நகர்த்தப்பட்டிருக்கலாம் அல்லது அதன் அணுகல் காலாவதியாகியிருக்கலாம். கோப்புகள் செயலியில் அதை மீண்டும் தேர்ந்தெடுக்கவும்.</string>
-    <string name="access_files_help">படங்கள், வீடியோக்கள், இசை மற்றும் ஆவணங்களைக் காட்ட சாதன அமைப்புகளில் கோப்புகளை நிர்வகிக்க PlainApp-ஐ அனுமதிக்கவும்.</string>
+    <string name="access_files_help">படங்கள், வீடியோக்கள், இசை மற்றும் ஆவணங்களைக் காட்ட சாதன அமைப்புகளில் கோப்புகளை நிர்வகிக்க Trasvase-ஐ அனுமதிக்கவும்.</string>
     <string name="access_feature_help">கணினி அனுமதி தேவை. அனுமதி வழங்க சுவிட்சை இயக்கவும்.</string>
     <string name="access_settings_title">தொலைநிலை அணுகல் அமைப்புகள்</string>
     <string name="access_settings_description">தொலைநிலை கிளையன்ட்கள் அணுகக்கூடிய ஃபோன் தரவையும் அம்சங்களையும் தேர்வுசெய்யவும்.</string>
@@ -44,7 +44,7 @@
     <string name="hardware_camera_description">இணைக்கப்பட்ட சாதனங்கள் இந்தக் கேமராவைப் பயன்படுத்த அனுமதிக்கவும்.</string>
     <string name="camera_switch_lens">கேமராவை மாற்றவும்</string>
     <string name="camera_unavailable">கேமரா கிடைக்கவில்லை</string>
-    <string name="camera_retry_hint">%1$s-இல் PlainApp-ஐ திறந்து வைத்து, கேமரா அனுமதியையும் பிணைய இணைப்பையும் சரிபார்க்கவும்.</string>
+    <string name="camera_retry_hint">%1$s-இல் Trasvase-ஐ திறந்து வைத்து, கேமரா அனுமதியையும் பிணைய இணைப்பையும் சரிபார்க்கவும்.</string>
     <string name="camera_photo">படம்</string>
     <string name="camera_video">காணொளி</string>
     <string name="camera_save_failed">படத் தொகுப்பில் சேமிக்க முடியவில்லை. அனுமதிகளையும் காலியான சேமிப்பிடத்தையும் சரிபார்க்கவும்.</string>

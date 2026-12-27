@@ -92,11 +92,7 @@ function fibonacci(n) {
 
 ## Links
 
-[Visit PlainApp](https://plainapp.app) for more information.
-
-## Images
-
-![PlainApp Logo](https://plainapp.app/plainapp.svg)
+[Visit Trasvase](https://github.com/Maravid26/trasvase-app) for more information.
 
 ## Math
 

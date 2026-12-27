@@ -53,7 +53,7 @@
     <string name="keywords">關鍵字</string>
     <string name="name">名稱</string>
     <string name="sort_by_random">隨機排序</string>
-    <string name="welcome_text">歡迎使用！您可以輕鬆地將文本、圖片和影片發送到本頁面，並在您的電腦上查看。\n如果您遇到問題，請發送郵件至support@plainapp.app尋求幫助，或者加入Discord討論: https://discord.gg/RQWcS6DEEe。</string>
+    <string name="welcome_text">歡迎使用！您可以輕鬆地將文本、圖片和影片發送到本頁面，並在您的電腦上查看。</string>
     <string name="donation">捐贈</string>
     <string name="logs">日誌</string>
     <string name="primary_color_hint">例如 #666666 或 666666</string>
@@ -67,7 +67,6 @@
     <string name="customize_features">自訂功能</string>
     <string name="auto_check_update">自動檢查更新</string>
     <string name="auto_check_update_desc">應用程式啟動時自動檢查新版本</string>
-    <string name="donation_desc">PlainApp 免費、開源，由一位獨立開發者打造。如果它幫你節省了時間，歡迎請作者喝杯咖啡。</string>
     <string name="drag_number_to_reorder_list">拖動數字以重新排列列表</string>
     <string name="client_connected">用戶端已連接</string>
     <string name="clients_online">%1$d 個用戶端在線</string>
@@ -75,8 +74,6 @@
     <string name="download_update_failed">下載失敗</string>
     <string name="download_on_github">在 GitHub 下載</string>
     <string name="official">官方</string>
-    <string name="official_website_title">探索 PlainApp 生態系統</string>
-    <string name="official_website_desc">PlainApp 是一個開源項目。訪問我們的官方網站，探索桌面客戶端、功能特性和產品路線圖。</string>
     <string name="simulate_crash">模擬崩潰</string>
     <string name="simulate_crash_desc">觸發測試崩潰以驗證崩潰報告是否正常運作</string>
     <string name="ui_components">UI 元件</string>
@@ -126,7 +123,6 @@
     <string name="ble_advertising_running">廣播執行中</string>
     <string name="ble_client_id">用戶端 ID</string>
     <string name="ble_service_uuid">服務 UUID</string>
-    <string name="donation_title">支持 PlainApp 開發</string>
     <string name="buy_me_a_coffee">請我喝杯咖啡</string>
     <string name="aware_attach_status">連線狀態</string>
     <string name="aware_discovered_peer_count">已發現的裝置</string>

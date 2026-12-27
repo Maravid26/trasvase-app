@@ -32,11 +32,12 @@ import com.ismartcoding.plain.ui.base.PBanner
 import com.ismartcoding.plain.ui.base.PFilledButton
 import com.ismartcoding.plain.ui.base.VerticalSpace
 import com.ismartcoding.plain.features.web.WebHelper
+import com.ismartcoding.plain.lib.UrlHelper
 import com.ismartcoding.plain.ui.settings.UpdateViewModel
 import com.ismartcoding.plain.ui.resources.Res as UiRes
 import com.ismartcoding.plain.ui.resources.lightbulb as ui_drawable_lightbulb
 
-private const val GITHUB_RELEASES_URL = "https://github.com/plainhub/plain-app/releases/latest"
+private const val GITHUB_RELEASES_URL = "${UrlHelper.SOURCE_CODE_URL}/releases/latest"
 
 @Composable
 fun UpdateBanner(updateVM: UpdateViewModel) {
