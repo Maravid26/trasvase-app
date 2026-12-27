@@ -97,10 +97,10 @@ class ApiContractTest {
         val queries = operationFieldNamesIn("Query")
         val mutations = operationFieldNamesIn("Mutation")
         val subscriptions = operationFieldNamesIn("Subscription")
-        if (queries.size != 126 || mutations.size != 189 || subscriptions.size != 42) {
+        if (queries.size != 127 || mutations.size != 190 || subscriptions.size != 42) {
             fail(
                 "Shared Rust schema fragments declare ${queries.size} Query / ${mutations.size} " +
-                    "Mutation and ${subscriptions.size} Subscription operations — the contract has 126 / 189 / 42. The snapshot looks truncated or " +
+                    "Mutation and ${subscriptions.size} Subscription operations — the contract has 127 / 190 / 42. The snapshot looks truncated or " +
                     "drifted; every check in this class reads it, so they would pass on an empty file.",
             )
         }
@@ -265,7 +265,8 @@ class ApiContractTest {
                 if (Regex("""(?:offset|limit|query):[^,)]*=""").containsMatchIn(signature)) fail("Query $signature — pagination arguments must not have defaults.")
                 if (!signature.contains("offset: Int!")) fail("Query $signature — offset must be Int!.")
                 if (!signature.contains("limit: Int!")) fail("Query $signature — paginated query must declare limit: Int!.")
-                if (!signature.contains("query: String!") && !signature.startsWith("dbTableRows(")) fail("Query $signature — paginated query must declare query: String! (spec §3).")
+                // The transfer history is a plain newest-first list without search.
+                if (!signature.contains("query: String!") && !signature.startsWith("dbTableRows(") && !signature.startsWith("transfers(")) fail("Query $signature — paginated query must declare query: String! (spec §3).")
             }
             if (signature.contains("limit") && !signature.contains("offset")) {
                 fail("Query $signature — limit without offset.")

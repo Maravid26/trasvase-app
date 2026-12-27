@@ -25,4 +25,12 @@
     <string name="event_reason_password_setup_required">Le mot de passe de connexion n’est pas configuré</string>
     <string name="event_reason_internal_error">Erreur interne du serveur</string>
     <string name="event_view_raw">Voir les données brutes</string>
+    <string name="transfers">Transfer history</string>
+    <string name="transfers_empty">Files you send or receive will appear here for 90 days.</string>
+    <string name="transfers_clear_confirm">Clear the whole history? Your files will not be deleted.</string>
+    <string name="transfer_sent_to">Sent to %1$s</string>
+    <string name="transfer_sent_by_link">Sent through a share link</string>
+    <string name="transfer_received_from">Received from %1$s</string>
+    <string name="transfer_all_failed">Did not finish</string>
+    <string name="transfer_some_failed">Files that did not finish: %1$d</string>
 </resources>

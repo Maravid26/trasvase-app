@@ -220,6 +220,9 @@ class Routing {
     object Events
 
     @Serializable
+    object Transfers
+
+    @Serializable
     object MdnsDebug
 
     @Serializable

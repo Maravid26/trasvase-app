@@ -75,6 +75,12 @@ object Query {
         field = "events",
     )
 
+    fun transfers(offset: Int, limit: Int): GraphqlRequest<List<com.ismartcoding.plain.models.Transfer>> = GraphqlRequest(
+        $$"query($offset: Int!, $limit: Int!) { transfers(offset: $offset, limit: $limit) { id direction deviceName name fileCount failedCount sizeBytes createdAt updatedAt } }",
+        mapOf(variable("offset", offset), variable("limit", limit)),
+        field = "transfers",
+    )
+
     fun appAccess(): GraphqlRequest<List<com.ismartcoding.plain.features.web.AccessFeature>> =
         GraphqlRequest<com.ismartcoding.plain.models.AppAccess>("query { app { access } }", field = "app").map { it.access }
 
