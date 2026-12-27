@@ -23,8 +23,8 @@ jobs:
       - name: Checks
         run: bash scripts/check-ci.sh
       - name: Debug APK
-        run: ./gradlew :app:assembleGithubDebug
+        run: ./gradlew :app:assembleGithubDebug :app:assembleGoogleDebug
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
         with:
           name: trasvase-debug-apk
-          path: app/build/outputs/apk/github/debug/*.apk
+          path: app/build/outputs/apk/*/debug/*.apk
