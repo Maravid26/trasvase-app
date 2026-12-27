@@ -165,4 +165,9 @@
     <string name="legacy_data_upgrade_delete_prompt">¿Eliminar las copias antiguas de los datos importados? Los datos importados seguirán disponibles en la aplicación.</string>
     <string name="source_code">Código fuente</string>
     <string name="based_on_plainapp">Basada en PlainApp (AGPL-3.0). Esta es una versión modificada.</string>
+    <string name="app_lock">Bloqueo de la app</string>
+    <string name="app_lock_desc">Pide la huella, la cara o el PIN del móvil al abrir la app o tras un minuto fuera de ella.</string>
+    <string name="app_lock_locked">Trasvase está bloqueada</string>
+    <string name="app_lock_unlock">Desbloquear</string>
+    <string name="app_lock_needs_screen_lock">Configura antes un PIN, un patrón o una contraseña como bloqueo de pantalla del móvil.</string>
 </resources>

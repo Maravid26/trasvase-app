@@ -165,4 +165,9 @@
     <string name="legacy_data_upgrade_delete_prompt">删除已导入数据的旧副本？导入的数据仍可在新版应用中使用。</string>
     <string name="source_code">源代码</string>
     <string name="based_on_plainapp">基于 PlainApp 的自由软件 (AGPL-3.0)</string>
+    <string name="app_lock">App lock</string>
+    <string name="app_lock_desc">Asks for your fingerprint, face or phone PIN when you open the app or after a minute away from it.</string>
+    <string name="app_lock_locked">Trasvase is locked</string>
+    <string name="app_lock_unlock">Unlock</string>
+    <string name="app_lock_needs_screen_lock">First set a PIN, pattern or password as your phone’s screen lock.</string>
 </resources>

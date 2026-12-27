@@ -146,6 +146,7 @@ kotlin {
 
             implementation(libs.androidx.exifinterface)
             implementation(libs.androidx.appcompat)
+            implementation(libs.androidx.biometric)
             implementation(libs.coil)
             implementation(libs.coil.gif)
             implementation(libs.coil.video)

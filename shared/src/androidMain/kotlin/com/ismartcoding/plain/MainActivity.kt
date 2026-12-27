@@ -46,6 +46,7 @@ import java.lang.ref.WeakReference
 import kotlinx.coroutines.launch
 import android.Manifest
 import com.ismartcoding.plain.ui.app.ActivityUiState
+import com.ismartcoding.plain.ui.lock.AppLock
 
 class MainActivity : AppCompatActivity() {
     internal var pickFileType = PickFileType.IMAGE
@@ -56,6 +57,7 @@ class MainActivity : AppCompatActivity() {
     internal val peerVM: PeerViewModel by viewModels()
     internal val channelVM: ChannelViewModel by viewModels()
     internal val uiState = ActivityUiState()
+    internal val appLock by lazy { AppLock(this) }
 
     internal val screenCapture = registerForActivityResult(ActivityResultContracts.StartActivityForResult()) { result ->
         if (result.resultCode == Activity.RESULT_OK && result.data != null && ScreenMirrorService.instance == null) {
@@ -134,6 +136,7 @@ class MainActivity : AppCompatActivity() {
         WindowCompat.getInsetsController(window, window.decorView).systemBarsBehavior = WindowInsetsControllerCompat.BEHAVIOR_SHOW_TRANSIENT_BARS_BY_SWIPE
         instance = WeakReference(this)
         mainActivity = this
+        appLock.onCreate(recreated = savedInstanceState != null)
         pendingCrashReport = CrashHandler.getPendingReport()
         try {
             val f = CursorWindow::class.java.getDeclaredField("sCursorWindowSize"); f.isAccessible = true; f.set(null, 100 * 1024 * 1024)
@@ -149,12 +152,29 @@ class MainActivity : AppCompatActivity() {
         openAfterHttpStart(intent)
     }
 
+    override fun onStart() {
+        super.onStart()
+        appLock.onStart()
+    }
+
+    override fun onPause() {
+        appLock.onPause()
+        super.onPause()
+    }
+
+    override fun onStop() {
+        super.onStop()
+        appLock.onStop()
+    }
+
     override fun onResume() {
         super.onResume()
+        appLock.onResume()
         HttpServerForegroundService.start(this)
     }
 
     override fun onDestroy() {
+        appLock.onDestroy()
         super.onDestroy()
         Permissions.release()
         unregisterReceiver(networkStateReceiver)

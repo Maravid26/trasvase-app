@@ -165,4 +165,9 @@
     <string name="legacy_data_upgrade_delete_prompt">இறக்குமதி செய்த தரவின் பழைய நகல்களை நீக்கவா? இறக்குமதி செய்த தரவு செயலியில் தொடர்ந்து கிடைக்கும்.</string>
     <string name="source_code">மூலக் குறியீடு</string>
     <string name="based_on_plainapp">PlainApp அடிப்படையிலான கட்டற்ற மென்பொருள் (AGPL-3.0)</string>
+    <string name="app_lock">App lock</string>
+    <string name="app_lock_desc">Asks for your fingerprint, face or phone PIN when you open the app or after a minute away from it.</string>
+    <string name="app_lock_locked">Trasvase is locked</string>
+    <string name="app_lock_unlock">Unlock</string>
+    <string name="app_lock_needs_screen_lock">First set a PIN, pattern or password as your phone’s screen lock.</string>
 </resources>
